@@ -122,6 +122,12 @@ function StateExplorer() {
 
         {activeState && (
           <div className="state-detail">
+            {activeState.image && (
+              <div className="state-cover-media">
+                <img src={activeState.image} alt={activeState.name} />
+              </div>
+            )}
+
             <div className="state-detail-hero">
               <div>
                 <p className="eyebrow">{activeState.region}</p>
@@ -281,9 +287,18 @@ function CultureItem({ item, category }) {
 
   return (
     <Link to={destination} className="state-culture-item">
-      <div className="state-culture-item-icon">
-        {getItemIcon(category)}
-      </div>
+      {item.image ? (
+        <img
+          className="state-culture-item-thumb"
+          src={item.image}
+          alt={item.name}
+          loading="lazy"
+        />
+      ) : (
+        <div className="state-culture-item-icon">
+          {getItemIcon(category)}
+        </div>
+      )}
 
       <div className="state-culture-item-content">
         <strong>{item.name}</strong>

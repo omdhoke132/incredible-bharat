@@ -271,7 +271,11 @@ function HeritageRail({ sites }) {
           {sites.map((site, index) => (
             <Link key={`${site.stateId}-${site.id}`} to={`/heritage/${encodeURIComponent(site.id)}`} className="bh-rail-card" style={{ "--tilt": `${index % 2 ? 2 : -2}deg` }}>
               <span className="bh-rail-number">{String(index + 1).padStart(2, "0")}</span>
-              <div className="bh-rail-arch" aria-hidden="true"><Glyph type="arch" /></div>
+              {site.image ? (
+                <img className="bh-rail-img" src={site.image} alt={site.name} loading="lazy" />
+              ) : (
+                <div className="bh-rail-arch" aria-hidden="true"><Glyph type="arch" /></div>
+              )}
               <small>{site.state}{site.period ? ` · ${site.period}` : ""}</small>
               <h3>{site.name}</h3>
               <p>{site.description}</p>
@@ -339,6 +343,9 @@ function StateAtlas({ states }) {
         <div className={`bh-state-preview${activeState ? " is-visible" : ""}`} ref={previewRef} aria-hidden="true">
           {activeState && (
             <div key={activeState.id}>
+              {activeState.image && (
+                <img className="bh-state-preview-img" src={activeState.image} alt={activeState.name} loading="lazy" />
+              )}
               <small>{activeState.region}</small>
               <strong>{activeState.name}</strong>
               <p>{activeState.description}</p>

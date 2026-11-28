@@ -73,6 +73,12 @@ function CulturalDetail() {
             </div>
           </section>
 
+          {item.image && (
+            <figure className="culture-detail-media">
+              <img src={item.image} alt={item.name} />
+            </figure>
+          )}
+
           <div className="culture-detail-grid">
             <section className="culture-detail-story">
               <p className="eyebrow">CULTURAL CONTEXT</p>

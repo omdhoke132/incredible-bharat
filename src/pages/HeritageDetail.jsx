@@ -101,6 +101,12 @@ function HeritageDetail() {
             </div>
           </section>
 
+          {heritage.image && (
+            <figure className="heritage-detail-media">
+              <img src={heritage.image} alt={heritage.name} />
+            </figure>
+          )}
+
           <section className="heritage-detail-body">
             <div className="heritage-story">
               <p className="eyebrow">THE STORY</p>

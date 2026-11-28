@@ -443,6 +443,12 @@ function CultureCard({
 
   return (
     <Link to={`/culture/${category}/${item.stateId}/${encodeURIComponent(item.id)}`} className="culture-card culture-card-link">
+      {item.image && (
+        <div className="culture-card-media">
+          <img src={item.image} alt={item.name} loading="lazy" />
+        </div>
+      )}
+
       <div className="culture-card-top">
         <span className="culture-icon">
           {config.icon}

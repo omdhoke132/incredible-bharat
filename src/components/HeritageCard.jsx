@@ -3,6 +3,12 @@
 function HeritageCard({ heritage }) {
   return (
     <article className="heritage-card">
+      {heritage.image && (
+        <div className="heritage-card-media">
+          <img src={heritage.image} alt={heritage.name} loading="lazy" />
+        </div>
+      )}
+
       <div className="heritage-card-top">
         <span className="heritage-icon">
           {heritage.icon || "🏛️"}
