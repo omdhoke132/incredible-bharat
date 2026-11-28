@@ -1,5 +1,6 @@
 ﻿const arunachalPradesh = {
   id: "arunachal-pradesh",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Tawang_Monastery_-_the_largest_in_India.jpg/1280px-Tawang_Monastery_-_the_largest_in_India.jpg",
   name: "Arunachal Pradesh",
   region: "Northeastern India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "tawang-monastery",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Tawang_Monastery_-_the_largest_in_India.jpg/1280px-Tawang_Monastery_-_the_largest_in_India.jpg",
       name: "Tawang Monastery",
       type: "Buddhist Monastery",
       period: "17th Century",

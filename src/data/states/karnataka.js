@@ -1,5 +1,6 @@
 ﻿const karnataka = {
   id: "karnataka",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1280px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg",
   name: "Karnataka",
   region: "South India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "hampi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1280px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg",
       name: "Group of Monuments at Hampi",
       location: "Vijayanagara district",
       period: "14th–16th century CE",
@@ -20,6 +22,7 @@
     },
     {
       id: "pattadakal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Pattadakal_000.JPG/1280px-Pattadakal_000.JPG",
       name: "Group of Monuments at Pattadakal",
       location: "Bagalkot",
       period: "7th–8th century CE",
@@ -31,6 +34,7 @@
     },
     {
       id: "belur-channakeshava",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg/1280px-The_Courtyard_of_Chennakesava_Temple_-_Belur.jpg",
       name: "Channakeshava Temple, Belur",
       location: "Hassan",
       period: "12th century CE",
@@ -42,6 +46,7 @@
     },
     {
       id: "halebidu-hoysalesvara",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Hoysaleshwara_temple_in_Monsoon.JPG/1280px-Hoysaleshwara_temple_in_Monsoon.JPG",
       name: "Hoysalesvara Temple, Halebidu",
       location: "Hassan",
       period: "12th century CE",
@@ -53,6 +58,7 @@
     },
     {
       id: "somanathapura-keshava",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Le_temple_de_Chennakesava_%28Somanathapura%2C_Inde%29_%2814465165685%29.jpg/1280px-Le_temple_de_Chennakesava_%28Somanathapura%2C_Inde%29_%2814465165685%29.jpg",
       name: "Keshava Temple, Somanathapura",
       location: "Mysuru district",
       period: "13th century CE",

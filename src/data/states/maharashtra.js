@@ -1,5 +1,6 @@
 ﻿const maharashtra = {
   id: "maharashtra",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ajanta_%2863%29.jpg/1280px-Ajanta_%2863%29.jpg",
   name: "Maharashtra",
   region: "West-Central India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "ajanta-caves",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Ajanta_%2863%29.jpg/1280px-Ajanta_%2863%29.jpg",
       name: "Ajanta Caves",
       location: "Chhatrapati Sambhajinagar",
       period: "2nd century BCE–6th century CE",
@@ -18,6 +20,7 @@
     },
     {
       id: "ellora-caves",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Ellora%2C_Aurangabad%2C_Maharashtra.jpg/1280px-Ellora%2C_Aurangabad%2C_Maharashtra.jpg",
       name: "Ellora Caves",
       location: "Chhatrapati Sambhajinagar",
       period: "6th–10th century CE",
@@ -27,6 +30,7 @@
     },
     {
       id: "elephanta-caves",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Elephanta_Caves_Trimurti.jpg/1280px-Elephanta_Caves_Trimurti.jpg",
       name: "Elephanta Caves",
       location: "Mumbai Harbour",
       period: "5th–8th century CE",
@@ -36,6 +40,7 @@
     },
     {
       id: "csmt",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Chhatrapati_shivaji_terminus%2C_esterno_01.jpg/1280px-Chhatrapati_shivaji_terminus%2C_esterno_01.jpg",
       name: "Chhatrapati Shivaji Maharaj Terminus",
       location: "Mumbai",
       period: "19th century",
@@ -45,6 +50,7 @@
     },
     {
       id: "victorian-art-deco-mumbai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Mumbai_03-2016_41_Bombay_High_Court.jpg/1280px-Mumbai_03-2016_41_Bombay_High_Court.jpg",
       name: "Victorian Gothic and Art Deco Ensembles of Mumbai",
       location: "Mumbai",
       period: "19th–20th century",
@@ -54,6 +60,7 @@
     },
     {
       id: "maratha-military-landscapes",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Salher_1.jpg/1280px-Salher_1.jpg",
       name: "Maratha Military Landscapes of India",
       location: "Maharashtra and Tamil Nadu",
       period: "17th–19th century",
@@ -63,6 +70,7 @@
     },
     {
       id: "raigad-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Nagarkhana%2C_Raigad_Fort%2C_India.jpg/1280px-Nagarkhana%2C_Raigad_Fort%2C_India.jpg",
       name: "Raigad Fort",
       location: "Raigad",
       period: "17th century",
@@ -72,6 +80,7 @@
     },
     {
       id: "sindhudurg-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Sindhudurg_fort.JPG/1280px-Sindhudurg_fort.JPG",
       name: "Sindhudurg Fort",
       location: "Malvan",
       period: "17th century",
@@ -81,6 +90,7 @@
     },
     {
       id: "shivneri-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Shivneri_and_Sahyadri.jpg/1280px-Shivneri_and_Sahyadri.jpg",
       name: "Shivneri Fort",
       location: "Junnar",
       period: "Medieval–early modern",
@@ -90,6 +100,7 @@
     },
     {
       id: "pratapgad-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Pratapgad_The_Fort_of_Valour.jpg/1280px-Pratapgad_The_Fort_of_Valour.jpg",
       name: "Pratapgad Fort",
       location: "Satara",
       period: "17th century",
@@ -99,6 +110,7 @@
     },
     {
       id: "panhala-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Panhala.10.jpg/1280px-Panhala.10.jpg",
       name: "Panhala Fort",
       location: "Kolhapur",
       period: "Ancient–Medieval",
@@ -108,6 +120,7 @@
     },
     {
       id: "daulatabad-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Daulatabad_Fort_a_view.JPG/1280px-Daulatabad_Fort_a_view.JPG",
       name: "Daulatabad Fort",
       location: "Chhatrapati Sambhajinagar",
       period: "12th century onward",

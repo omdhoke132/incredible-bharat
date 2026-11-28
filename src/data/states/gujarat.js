@@ -1,5 +1,6 @@
 ﻿const gujarat = {
   id: "gujarat",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/1280px-Rani_ki_vav_02.jpg",
   name: "Gujarat",
   region: "West India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "dholavira",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DHOLAVIRA_SITE_%2824%29.jpg/1280px-DHOLAVIRA_SITE_%2824%29.jpg",
       name: "Dholavira: A Harappan City",
       location: "Kutch",
       period: "3rd–2nd millennium BCE",
@@ -20,6 +22,7 @@
     },
     {
       id: "rani-ki-vav",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/1280px-Rani_ki_vav_02.jpg",
       name: "Rani-ki-Vav",
       location: "Patan",
       period: "11th century CE",
@@ -31,6 +34,7 @@
     },
     {
       id: "historic-ahmedabad",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/City_Walls_of_Ahmedabad_1866.jpg/1280px-City_Walls_of_Ahmedabad_1866.jpg",
       name: "Historic City of Ahmadabad",
       location: "Ahmedabad",
       period: "15th century CE onward",
@@ -42,6 +46,7 @@
     },
     {
       id: "champaner-pavagadh",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Jain_Temple%2C_Pavagadh_%28cropped%29.jpg/1280px-Jain_Temple%2C_Pavagadh_%28cropped%29.jpg",
       name: "Champaner-Pavagadh Archaeological Park",
       location: "Panchmahal",
       period: "8th–16th century CE",
@@ -53,6 +58,7 @@
     },
     {
       id: "modhera-sun-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Surya_mandhir.jpg/1280px-Surya_mandhir.jpg",
       name: "Modhera Sun Temple",
       location: "Mehsana",
       period: "11th century CE",

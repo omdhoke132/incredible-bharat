@@ -1,5 +1,6 @@
 ﻿const odisha = {
   id: "odisha",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
   name: "Odisha",
   region: "East India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "konark-sun-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
       name: "Sun Temple, Konark",
       location: "Konark, Puri",
       period: "13th century CE",

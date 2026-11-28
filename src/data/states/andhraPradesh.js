@@ -1,5 +1,6 @@
 ﻿const andhraPradesh = {
   id: "andhra-pradesh",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
   name: "Andhra Pradesh",
   region: "Southern India",
 
@@ -49,6 +50,7 @@
     },
     {
       id: "tirumala",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
       name: "Tirumala Venkateswara Temple",
       type: "Temple & Pilgrimage",
       period: "Medieval to Modern",

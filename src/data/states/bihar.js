@@ -1,5 +1,6 @@
 ﻿const bihar = {
   id: "bihar",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/1280px-Mahabodhitemple.jpg",
   name: "Bihar",
   region: "East India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "mahabodhi-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/1280px-Mahabodhitemple.jpg",
       name: "Mahabodhi Temple Complex",
       location: "Bodh Gaya",
       period: "Ancient",
@@ -20,6 +22,7 @@
     },
     {
       id: "nalanda-mahavihara",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg/1280px-Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg",
       name: "Nalanda Mahavihara",
       location: "Nalanda",
       period: "5th–13th century CE",

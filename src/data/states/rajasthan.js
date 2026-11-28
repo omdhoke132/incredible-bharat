@@ -1,5 +1,6 @@
 ﻿const rajasthan = {
   id: "rajasthan",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg/1280px-20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg",
   name: "Rajasthan",
   region: "North-West India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "hill-forts-rajasthan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Jaipur_03-2016_04_Amber_Fort.jpg/1280px-Jaipur_03-2016_04_Amber_Fort.jpg",
       name: "Hill Forts of Rajasthan",
       location: "Multiple locations",
       period: "8th–18th century CE",
@@ -20,6 +22,7 @@
     },
     {
       id: "chittorgarh-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Chittorgarh_fort.JPG/1280px-Chittorgarh_fort.JPG",
       name: "Chittorgarh Fort",
       location: "Chittorgarh",
       period: "Medieval",
@@ -31,6 +34,7 @@
     },
     {
       id: "kumbhalgarh-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Kumbhalgarh_055.jpg/1280px-Kumbhalgarh_055.jpg",
       name: "Kumbhalgarh Fort",
       location: "Rajsamand",
       period: "15th century CE",
@@ -42,6 +46,7 @@
     },
     {
       id: "ranthambore-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Ranthambhore_Fort.jpg/1280px-Ranthambhore_Fort.jpg",
       name: "Ranthambore Fort",
       location: "Sawai Madhopur",
       period: "Medieval",
@@ -53,6 +58,7 @@
     },
     {
       id: "gagron-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Gagron_fort_2nd_view.jpg/1280px-Gagron_fort_2nd_view.jpg",
       name: "Gagron Fort",
       location: "Jhalawar",
       period: "Medieval",
@@ -64,6 +70,7 @@
     },
     {
       id: "amber-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg/1280px-20191219_Fort_Amber%2C_Amer%2C_Jaipur_0955_9481.jpg",
       name: "Amber Fort",
       location: "Jaipur",
       period: "16th–18th century CE",
@@ -75,6 +82,7 @@
     },
     {
       id: "jaisalmer-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Jaisalmer_forteresse.jpg/1280px-Jaisalmer_forteresse.jpg",
       name: "Jaisalmer Fort",
       location: "Jaisalmer",
       period: "12th century CE onward",
@@ -86,6 +94,7 @@
     },
     {
       id: "jaipur-city",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
       name: "Jaipur City",
       location: "Jaipur",
       period: "18th century CE",
@@ -97,6 +106,7 @@
     },
     {
       id: "jantar-mantar-jaipur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20191218_Jantar_Mantar,_Jaipur_0908_8989.jpg/1280px-20191218_Jantar_Mantar,_Jaipur_0908_8989.jpg",
       name: "Jantar Mantar, Jaipur",
       location: "Jaipur",
       period: "18th century CE",
@@ -108,6 +118,7 @@
     },
     {
       id: "keoladeo-national-park",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Great_Egret_at_Keoladeo_Ghana_National_Park%2C_Bharatpur%2C_India.jpg/1280px-Great_Egret_at_Keoladeo_Ghana_National_Park%2C_Bharatpur%2C_India.jpg",
       name: "Keoladeo National Park",
       location: "Bharatpur",
       period: "Historic wetland landscape",

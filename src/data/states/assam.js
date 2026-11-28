@@ -1,5 +1,6 @@
 ﻿const assam = {
   id: "assam",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Beauty_of_Kaziranga_National_Park.jpg/1280px-Beauty_of_Kaziranga_National_Park.jpg",
   name: "Assam",
   region: "Northeastern India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "kaziranga-national-park",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Beauty_of_Kaziranga_National_Park.jpg/1280px-Beauty_of_Kaziranga_National_Park.jpg",
       name: "Kaziranga National Park",
       type: "Natural Heritage",
       period: "20th Century",
@@ -19,6 +21,7 @@
     },
     {
       id: "manas-wildlife-sanctuary",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Manas_landscape_rhino.jpg/1280px-Manas_landscape_rhino.jpg",
       name: "Manas Wildlife Sanctuary",
       type: "Natural Heritage",
       period: "20th Century",

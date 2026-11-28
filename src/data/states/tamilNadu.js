@@ -1,5 +1,6 @@
 ﻿const tamilNadu = {
   id: "tamil-nadu",
+  image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg/1280px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg",
   name: "Tamil Nadu",
   region: "South India",
 
@@ -9,6 +10,7 @@
   heritage: [
     {
       id: "mahabalipuram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg/1280px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg",
       name: "Group of Monuments at Mahabalipuram",
       location: "Mahabalipuram",
       period: "7th–8th century CE",
@@ -20,6 +22,7 @@
     },
     {
       id: "brihadisvara-thanjavur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1280px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg",
       name: "Brihadisvara Temple, Thanjavur",
       location: "Thanjavur",
       period: "11th century CE",
@@ -31,6 +34,7 @@
     },
     {
       id: "gangaikondacholisvaram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/GangaiKonda_Cholapuram%28Front_View%29.JPG/1280px-GangaiKonda_Cholapuram%28Front_View%29.JPG",
       name: "Gangaikondacholisvaram Temple",
       location: "Gangaikonda Cholapuram",
       period: "11th century CE",
@@ -42,6 +46,7 @@
     },
     {
       id: "airavatesvara-darasuram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/A_different_view_of_Airavatesvara_Temple.jpg/1280px-A_different_view_of_Airavatesvara_Temple.jpg",
       name: "Airavatesvara Temple, Darasuram",
       location: "Darasuram",
       period: "12th century CE",
@@ -53,6 +58,7 @@
     },
     {
       id: "nilgiri-mountain-railway",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/NMR_train_at_Ketti_05-02-26_75.jpeg/1280px-NMR_train_at_Ketti_05-02-26_75.jpeg",
       name: "Nilgiri Mountain Railway",
       location: "Nilgiris",
       period: "19th–20th century",
@@ -64,6 +70,7 @@
     },
     {
       id: "gingee-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Gingee_Fort_panorama.jpg/1280px-Gingee_Fort_panorama.jpg",
       name: "Gingee Fort",
       location: "Villupuram",
       period: "Medieval–early modern",
