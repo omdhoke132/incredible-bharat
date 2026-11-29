@@ -452,7 +452,7 @@ export default function Home() {
         <Embers />
 
         <div className="bh-hero-copy">
-          <p className="bh-kicker bh-rise" style={{ "--d": "200ms" }}><span className="pulse-dot" /> Many worlds · One Bharat</p>
+          <p className="bh-kicker bh-rise" style={{ "--d": "200ms" }}><span className="kicker-bar" aria-hidden="true" /> Many worlds · One Bharat</p>
           <h1>
             <span className="bh-line"><SplitText text="A country" delay={350} /></span>
             <span className="bh-line"><SplitText text="of stories," delay={650} className="accent" /></span>

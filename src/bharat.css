@@ -27,8 +27,7 @@ em{font-style:italic;color:var(--saffron)}
 .navbar.is-scrolled{height:70px;border-color:var(--line)}
 .navbar.is-hidden{transform:translateY(-100%)}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
-.logo-mark{width:38px;height:38px;stroke:var(--saffron);fill:none;stroke-width:1.6;animation:spin 18s linear infinite}
-.logo:hover .logo-mark{animation-duration:2s}
+.logo-mark{width:29px;height:34px;fill:#c94b36;stroke:none;background:transparent;border:0;border-radius:0;animation:none}
 .logo-copy{display:flex;flex-direction:column}
 .logo strong{font-family:var(--serif);font-size:26px;font-weight:400;line-height:1}
 .logo small{font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
@@ -54,8 +53,7 @@ body.menu-open{overflow:hidden}
 
 /* shared */
 .bh-kicker{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:var(--saffron);display:flex;align-items:center;gap:10px;margin:0 0 18px}
-.pulse-dot{width:8px;height:8px;border-radius:50%;background:var(--saffron);animation:pulse 1.8s infinite}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(217,119,43,.6)}100%{box-shadow:0 0 0 14px rgba(217,119,43,0)}}
+.kicker-bar{width:30px;height:3px;border-radius:2px;flex:none;background:linear-gradient(90deg,#e97824 0 33%,#efe3cb 33% 66%,#2e7d4f 66% 100%);box-shadow:inset 0 0 0 1px rgba(40,28,24,.14)}
 .bh-btn{display:inline-flex;gap:14px;align-items:center;padding:16px 26px;border-radius:99px;background:var(--saffron);color:#1c1510;text-decoration:none;font-weight:600;font-size:14px;position:relative;overflow:hidden;isolation:isolate;transition:transform .3s var(--ease),color .3s}
 .bh-btn::before{content:'';position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .45s var(--ease);z-index:-1;border-radius:inherit}
 .bh-btn:hover{color:var(--paper);transform:translateY(-3px)}
