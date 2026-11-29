@@ -145,7 +145,7 @@ export default async function handler(req, res) {
       success: true,
       answer,
       sources: context.sources,
-      matchedEntries: context.records.map(({ name, state, category }) => ({ name, state, category }))
+      matchedEntries: context.records.map(({ name, state, category, image }) => ({ name, state, category, image }))
     });
   } catch (error) {
     console.error("AI Guide request failed:", error?.message || "Unknown provider error");

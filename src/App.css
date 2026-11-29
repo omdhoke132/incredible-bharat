@@ -5150,6 +5150,14 @@ body{background:#fff8ee;color:#281c18}.navbar{background:rgba(255,248,238,.94)}.
   font-size: 0.82rem;
 }
 
+.ai-source-panel li img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
 .ai-source-panel a {
   color: #7b351f;
   font-weight: 700;

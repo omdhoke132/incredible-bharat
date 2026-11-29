@@ -115,6 +115,7 @@ export async function retrieveCulture(question) {
             significance: String(item.significance || "").slice(0, 400),
             period: String(item.period || item.era || ""),
             location: String(item.location || item.city || ""),
+            image: String(item.image || ""),
             unesco: normalizeUnesco(item.unesco ?? item.unescoStatus)
           });
         }

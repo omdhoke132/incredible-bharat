@@ -397,6 +397,9 @@ function AIGuide() {
               <ul>
                 {matchedEntries.map((entry) => (
                   <li key={entry.state + "-" + entry.category + "-" + entry.name}>
+                    {entry.image && (
+                      <img src={entry.image} alt={entry.name} loading="lazy" />
+                    )}
                     <strong>{entry.name}</strong>
                     <span>{entry.category} · {entry.state}</span>
                   </li>
