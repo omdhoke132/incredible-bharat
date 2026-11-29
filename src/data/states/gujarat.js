@@ -70,6 +70,7 @@
     },
     {
       id: "vadnagar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Vadnagar%27s_Kirti_Toran_full_shot_with_beautiful_clouds.JPG/1280px-Vadnagar%27s_Kirti_Toran_full_shot_with_beautiful_clouds.JPG",
       name: "Vadnagar Historic Town",
       location: "Mehsana",
       period: "Ancient–medieval",
@@ -81,6 +82,7 @@
     },
     {
       id: "lothal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Lothal.jpg/1280px-Lothal.jpg",
       name: "Lothal",
       location: "Ahmedabad district",
       period: "Harappan",
@@ -92,6 +94,7 @@
     },
     {
       id: "sites-of-satyagraha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Sabarmati_Ashram.jpg/1280px-Sabarmati_Ashram.jpg",
       name: "Sites of Satyagraha",
       location: "Gujarat",
       period: "20th century",
@@ -103,6 +106,7 @@
     },
     {
       id: "adalam-stepwell",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Adalaj_Stepwell.jpg/1280px-Adalaj_Stepwell.jpg",
       name: "Adalaj Stepwell",
       location: "Gandhinagar",
       period: "15th century CE",
@@ -114,6 +118,7 @@
     },
     {
       id: "sarkhej-roza",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Sarkhej_Roza.jpg/1280px-Sarkhej_Roza.jpg",
       name: "Sarkhej Roza",
       location: "Ahmedabad",
       period: "15th century CE",
@@ -125,6 +130,7 @@
     },
     {
       id: "sidi-saiyyed",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Sidi_Saiyyed_Mosque%2C_Ahmedabad.jpg/1280px-Sidi_Saiyyed_Mosque%2C_Ahmedabad.jpg",
       name: "Sidi Saiyyed Mosque",
       location: "Ahmedabad",
       period: "16th century CE",
@@ -136,6 +142,7 @@
     },
     {
       id: "bhadra-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Bhadra_fort_gate_from_inside.JPG/1280px-Bhadra_fort_gate_from_inside.JPG",
       name: "Bhadra Fort",
       location: "Ahmedabad",
       period: "15th century CE",
@@ -147,6 +154,7 @@
     },
     {
       id: "somnath-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Somnath_Temple.jpg/1280px-Somnath_Temple.jpg",
       name: "Somnath Temple",
       location: "Prabhas Patan",
       period: "Ancient–modern",
@@ -158,6 +166,7 @@
     },
     {
       id: "dwarkadhish-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Dwarka_Temple.jpg/1280px-Dwarka_Temple.jpg",
       name: "Dwarkadhish Temple",
       location: "Dwarka",
       period: "Ancient–medieval tradition",
@@ -169,6 +178,7 @@
     },
     {
       id: "palitana-shatrunjaya",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Palitana_temples.jpg/1280px-Palitana_temples.jpg",
       name: "Shatrunjaya Hill Temples",
       location: "Palitana",
       period: "Medieval–modern",
@@ -180,6 +190,7 @@
     },
     {
       id: "girnar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Mount_Girnar.jpg/1280px-Mount_Girnar.jpg",
       name: "Girnar Pilgrimage Landscape",
       location: "Junagadh",
       period: "Ancient–modern",
@@ -191,6 +202,7 @@
     },
     {
       id: "junagadh-uparkot",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Uparkot_fort_of_Junagadh_%2829428%29.jpg/1280px-Uparkot_fort_of_Junagadh_%2829428%29.jpg",
       name: "Uparkot Fort",
       location: "Junagadh",
       period: "Ancient–medieval",
@@ -202,6 +214,7 @@
     },
     {
       id: "ashokan-rock-edicts",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Ashoka_Rock_Edict_at_Junagadh.jpg/1280px-Ashoka_Rock_Edict_at_Junagadh.jpg",
       name: "Ashokan Rock Edicts",
       location: "Junagadh",
       period: "3rd century BCE",
@@ -213,6 +226,7 @@
     },
     {
       id: "lakhpat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Lakhpat_fort_gate_2014-01-27_13-02.jpg/1280px-Lakhpat_fort_gate_2014-01-27_13-02.jpg",
       name: "Lakhpat Fortified Town",
       location: "Kutch",
       period: "18th century CE",
@@ -224,6 +238,7 @@
     },
     {
       id: "mandvi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Vijay_Vilas_Palace.jpg/1280px-Vijay_Vilas_Palace.jpg",
       name: "Mandvi Heritage Town",
       location: "Kutch",
       period: "Medieval–modern",
@@ -235,6 +250,7 @@
     },
     {
       id: "vadodara-palaces",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Lakshmi_Vilas_Palace%2C_Vadodara.jpg/1280px-Lakshmi_Vilas_Palace%2C_Vadodara.jpg",
       name: "Vadodara Royal Heritage",
       location: "Vadodara",
       period: "18th–20th century",
@@ -249,6 +265,7 @@
   festivals: [
     {
       id: "navratri-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Navratri_Garba.jpg/1280px-Navratri_Garba.jpg",
       name: "Navratri",
       type: "Festival",
       region: "Across Gujarat",
@@ -265,6 +282,7 @@
     },
     {
       id: "rann-utsav",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Rann_Utsav.jpg/1280px-Rann_Utsav.jpg",
       name: "Rann Utsav",
       type: "Cultural Festival",
       region: "Kutch",
@@ -281,6 +299,7 @@
     },
     {
       id: "tarnetar-fair",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Tarnetar_Fair.jpg/1280px-Tarnetar_Fair.jpg",
       name: "Tarnetar Fair",
       type: "Folk Fair",
       region: "Surendranagar",
@@ -313,6 +332,7 @@
     },
     {
       id: "kavant-fair",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Kavant_Fair.jpg/1280px-Kavant_Fair.jpg",
       name: "Kavant Fair",
       type: "Tribal Festival",
       region: "Chhota Udepur",
@@ -329,6 +349,7 @@
     },
     {
       id: "shamlaji-mela",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Shamlaji_Temple.jpg/1280px-Shamlaji_Temple.jpg",
       name: "Shamlaji Mela",
       type: "Religious Fair",
       region: "Sabarkantha",
@@ -364,6 +385,7 @@
   traditions: [
     {
       id: "garba",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Garba.jpg/1280px-Garba.jpg",
       name: "Garba",
       category: "Folk Dance",
       description:
@@ -371,6 +393,7 @@
     },
     {
       id: "dandiya-raas",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Dandiya_Raas.jpg/1280px-Dandiya_Raas.jpg",
       name: "Dandiya Raas",
       category: "Folk Dance",
       description:
@@ -399,6 +422,7 @@
     },
     {
       id: "padhar-dance",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Padhar_dance.jpg/1280px-Padhar_dance.jpg",
       name: "Padhar Dance",
       category: "Community Dance",
       description:
@@ -437,6 +461,7 @@
   music: [
     {
       id: "garba-songs",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Garba.jpg/1280px-Garba.jpg",
       name: "Garba Songs",
       category: "Folk Music",
       description:
@@ -496,6 +521,7 @@
     },
     {
       id: "dholak-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Dholak.jpg/1280px-Dholak.jpg",
       name: "Dholak",
       category: "Percussion",
       description:
@@ -510,6 +536,7 @@
     },
     {
       id: "morchang-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Morchang.jpg/1280px-Morchang.jpg",
       name: "Morchang",
       category: "Jew's Harp",
       description:
@@ -527,6 +554,7 @@
   arts: [
     {
       id: "pithora-painting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Pithora.jpg/1280px-Pithora.jpg",
       name: "Pithora Painting",
       category: "Ritual Painting",
       description:
@@ -541,6 +569,7 @@
     },
     {
       id: "rogan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Rogan_painting.jpg/1280px-Rogan_painting.jpg",
       name: "Rogan Art",
       category: "Textile Art",
       description:
@@ -565,6 +594,7 @@
   crafts: [
     {
       id: "patola",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Patola.jpg/1280px-Patola.jpg",
       name: "Patola",
       category: "Textile Craft",
       description:
@@ -572,6 +602,7 @@
     },
     {
       id: "bandhani-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bandhani.jpg/1280px-Bandhani.jpg",
       name: "Bandhani",
       category: "Tie-Dye Craft",
       description:
@@ -652,6 +683,7 @@
     },
     {
       id: "bandhani-textile",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bandhani.jpg/1280px-Bandhani.jpg",
       name: "Bandhani",
       category: "Tie-Dye",
       description:
@@ -690,6 +722,7 @@
   cuisine: [
     {
       id: "dhokla",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Dhokla.jpg/1280px-Dhokla.jpg",
       name: "Dhokla",
       type: "Snack",
       description:
@@ -697,6 +730,7 @@
     },
     {
       id: "khaman",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Khaman.jpg/1280px-Khaman.jpg",
       name: "Khaman",
       type: "Snack",
       description:
@@ -704,6 +738,7 @@
     },
     {
       id: "khandvi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Khandvi.jpg/1280px-Khandvi.jpg",
       name: "Khandvi",
       type: "Snack",
       description:
@@ -725,6 +760,7 @@
     },
     {
       id: "thepla",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Thepla.jpg/1280px-Thepla.jpg",
       name: "Thepla",
       type: "Flatbread",
       description:
@@ -739,6 +775,7 @@
     },
     {
       id: "patra",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Patra.jpg/1280px-Patra.jpg",
       name: "Patra",
       type: "Snack",
       description:
@@ -753,6 +790,7 @@
     },
     {
       id: "dabeli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dabeli.jpg/1280px-Dabeli.jpg",
       name: "Dabeli",
       type: "Street Food",
       description:
@@ -760,6 +798,7 @@
     },
     {
       id: "undhiyu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Undhiyu.jpg/1280px-Undhiyu.jpg",
       name: "Undhiyu",
       type: "Vegetable Dish",
       description:
@@ -774,6 +813,7 @@
     },
     {
       id: "gujarati-kadhi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Gujarati_Kadhi.jpg/1280px-Gujarati_Kadhi.jpg",
       name: "Gujarati Kadhi",
       type: "Main Dish",
       description:
@@ -798,6 +838,7 @@
   communities: [
     {
       id: "bhil-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bhil_tribe.jpg/1280px-Bhil_tribe.jpg",
       name: "Bhil",
       region: "Eastern Gujarat",
       description:
@@ -812,6 +853,7 @@
     },
     {
       id: "rabari-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Rabari.jpg/1280px-Rabari.jpg",
       name: "Rabari",
       region: "Kutch and Saurashtra",
       description:
@@ -854,6 +896,7 @@
     },
     {
       id: "koli-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Koli_people.jpg/1280px-Koli_people.jpg",
       name: "Koli",
       region: "Central and coastal Gujarat",
       description:
@@ -878,6 +921,7 @@
   culturalPlaces: [
     {
       id: "ahmedabad",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Jama_Masjid%2C_Ahmedabad.jpg/1280px-Jama_Masjid%2C_Ahmedabad.jpg",
       name: "Ahmedabad",
       type: "Heritage City",
       description:
@@ -885,6 +929,7 @@
     },
     {
       id: "patan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/1280px-Rani_ki_vav_02.jpg",
       name: "Patan",
       type: "Heritage & Textile City",
       description:
@@ -892,6 +937,7 @@
     },
     {
       id: "kutch",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Rann_of_Kutch.jpg/1280px-Rann_of_Kutch.jpg",
       name: "Kutch",
       type: "Cultural Region",
       description:
@@ -899,6 +945,7 @@
     },
     {
       id: "bhuj",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Prag_Mahal.jpg/1280px-Prag_Mahal.jpg",
       name: "Bhuj",
       type: "Cultural Centre",
       description:
@@ -906,6 +953,7 @@
     },
     {
       id: "vadodara",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Lakshmi_Vilas_Palace%2C_Vadodara.jpg/1280px-Lakshmi_Vilas_Palace%2C_Vadodara.jpg",
       name: "Vadodara",
       type: "Cultural City",
       description:
@@ -920,6 +968,7 @@
     },
     {
       id: "modhera",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Surya_mandhir.jpg/1280px-Surya_mandhir.jpg",
       name: "Modhera",
       type: "Heritage Site",
       description:
@@ -927,6 +976,7 @@
     },
     {
       id: "junagadh",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Mahabat_Maqbara.jpg/1280px-Mahabat_Maqbara.jpg",
       name: "Junagadh",
       type: "Heritage City",
       description:
@@ -941,6 +991,7 @@
     },
     {
       id: "somnath",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Somnath_Temple.jpg/1280px-Somnath_Temple.jpg",
       name: "Somnath",
       type: "Pilgrimage Centre",
       description:
@@ -948,6 +999,7 @@
     },
     {
       id: "palitana",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Palitana_temples.jpg/1280px-Palitana_temples.jpg",
       name: "Palitana",
       type: "Jain Pilgrimage Centre",
       description:
@@ -962,6 +1014,7 @@
     },
     {
       id: "dang",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Saputara.jpg/1280px-Saputara.jpg",
       name: "Dang",
       type: "Tribal Cultural Region",
       description:
@@ -972,6 +1025,7 @@
   institutions: [
     {
       id: "sabarmati-ashram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Sabarmati_Ashram.jpg/1280px-Sabarmati_Ashram.jpg",
       name: "Sabarmati Ashram",
       city: "Ahmedabad",
       type: "Historic Institution",
@@ -1050,6 +1104,7 @@
   literature: [
     {
       id: "narsinh-mehta",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Narsinh_Mehta.jpg/1280px-Narsinh_Mehta.jpg",
       name: "Narsinh Mehta",
       description:
         "Famous medieval Gujarati Bhakti poet associated with devotional songs and the Vaishnava tradition."
@@ -1080,6 +1135,7 @@
     },
     {
       id: "mahatma-gandhi-literary-heritage",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Gandhi_1944.jpg/1280px-Gandhi_1944.jpg",
       name: "Gandhian Literary Heritage",
       description:
         "Gujarati writings of Mahatma Gandhi form an important part of modern Indian political and ethical literature."
@@ -1089,12 +1145,14 @@
   knowledgeHeritage: [
     {
       id: "dholavira-water-engineering",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DHOLAVIRA_SITE_%2824%29.jpg/1280px-DHOLAVIRA_SITE_%2824%29.jpg",
       name: "Dholavira Water Engineering",
       description:
         "Advanced Harappan systems of reservoirs, channels and water storage adapted to an arid environment."
     },
     {
       id: "stepwell-engineering-gujarat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Rani_ki_vav_02.jpg/1280px-Rani_ki_vav_02.jpg",
       name: "Stepwell Engineering",
       description:
         "Sophisticated architectural and hydraulic knowledge developed to store and access groundwater."
@@ -1113,6 +1171,7 @@
     },
     {
       id: "rogan-technique",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Rogan_painting.jpg/1280px-Rogan_painting.jpg",
       name: "Rogan Painting Technique",
       description:
         "Specialised knowledge of preparing coloured castor-oil paste and creating textile designs."

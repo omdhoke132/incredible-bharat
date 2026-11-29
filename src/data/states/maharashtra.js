@@ -133,6 +133,7 @@
   festivals: [
     {
       id: "ganesh-chaturthi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Ganesh_Chaturthi.jpg/1280px-Ganesh_Chaturthi.jpg",
       name: "Ganesh Chaturthi",
       type: "Festival",
       region: "Across Maharashtra",
@@ -140,6 +141,7 @@
     },
     {
       id: "gudi-padwa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Gudhi_Padwa.jpg/1280px-Gudhi_Padwa.jpg",
       name: "Gudi Padwa",
       type: "New Year Festival",
       region: "Across Maharashtra",
@@ -175,6 +177,7 @@
     },
     {
       id: "pola",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Bail_Pola.jpg/1280px-Bail_Pola.jpg",
       name: "Pola",
       type: "Agrarian Festival",
       region: "Vidarbha and rural Maharashtra",
@@ -182,6 +185,7 @@
     },
     {
       id: "nag-panchami",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Nag_Panchami.jpg/1280px-Nag_Panchami.jpg",
       name: "Nag Panchami",
       type: "Religious Festival",
       region: "Across Maharashtra",
@@ -203,6 +207,7 @@
     },
     {
       id: "diwali",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Diwali.jpg/1280px-Diwali.jpg",
       name: "Diwali",
       type: "Festival",
       region: "Across Maharashtra",
@@ -244,18 +249,21 @@
     },
     {
       id: "bharud",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Bharud.jpg/1280px-Bharud.jpg",
       name: "Bharud",
       category: "Devotional Folk Performance",
       description: "Saint-poet tradition using allegory, humour and performance to communicate spiritual ideas."
     },
     {
       id: "lezim",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Lezim.jpg/1280px-Lezim.jpg",
       name: "Lezim",
       category: "Folk Dance",
       description: "Percussive group dance using the lezim instrument, often performed at processions and celebrations."
     },
     {
       id: "koli-dance",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Koli_Dance.jpg/1280px-Koli_Dance.jpg",
       name: "Koli Dance",
       category: "Community Dance",
       description: "Dance tradition of coastal fishing communities reflecting maritime life and local identity."
@@ -283,6 +291,7 @@
   music: [
     {
       id: "abhang",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Abhang.jpg/1280px-Abhang.jpg",
       name: "Abhang",
       category: "Devotional",
       description: "Devotional songs central to the Varkari tradition and worship of Vitthal."
@@ -307,6 +316,7 @@
     },
     {
       id: "bhajan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Bhajan.jpg/1280px-Bhajan.jpg",
       name: "Marathi Bhajan",
       category: "Devotional",
       description: "Devotional singing tradition found across temples, pilgrimage communities and households."
@@ -340,6 +350,7 @@
     },
     {
       id: "lezim-instrument",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Lezim.jpg/1280px-Lezim.jpg",
       name: "Lezim",
       category: "Percussion",
       description: "Handheld rhythmic instrument that also gives its name to the associated group dance."
@@ -355,6 +366,7 @@
   arts: [
     {
       id: "warli-painting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Warli_painting.jpg/1280px-Warli_painting.jpg",
       name: "Warli Painting",
       category: "Painting",
       description: "Geometric tribal painting tradition portraying village life, farming, animals, rituals and community relationships."
@@ -379,6 +391,7 @@
     },
     {
       id: "mashru-himroo",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Himroo_shawl.jpg/1280px-Himroo_shawl.jpg",
       name: "Himroo and Mashru Decorative Weaving",
       category: "Textile Art",
       description: "Historic Deccan weaving traditions associated particularly with the Chhatrapati Sambhajinagar region."
@@ -394,6 +407,7 @@
     },
     {
       id: "kolhapuri-chappal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Kolhapuri_chappals.jpg/1280px-Kolhapuri_chappals.jpg",
       name: "Kolhapuri Chappal",
       category: "Leather Craft",
       description: "Handcrafted leather footwear associated with Kolhapur and traditional artisanal techniques."
@@ -418,6 +432,7 @@
     },
     {
       id: "himroo",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Himroo.jpg/1280px-Himroo.jpg",
       name: "Himroo",
       category: "Weaving",
       description: "Decorative woven textile tradition historically associated with the Deccan and Chhatrapati Sambhajinagar."
@@ -439,6 +454,7 @@
     },
     {
       id: "himroo-textile",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Himroo_shawl.jpg/1280px-Himroo_shawl.jpg",
       name: "Himroo",
       category: "Woven Textile",
       description: "Historic patterned textile tradition associated with the Deccan."
@@ -460,30 +476,35 @@
   cuisine: [
     {
       id: "vada-pav",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Vada_Pav.jpg/1280px-Vada_Pav.jpg",
       name: "Vada Pav",
       type: "Street Food",
       description: "Spiced potato fritter served in a pav with chutneys; an iconic urban food of Maharashtra."
     },
     {
       id: "misal-pav",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Misal_Pav.jpg/1280px-Misal_Pav.jpg",
       name: "Misal Pav",
       type: "Street Food",
       description: "Spiced sprout curry served with bread, farsan and regional accompaniments."
     },
     {
       id: "puran-poli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Puran_Poli.jpg/1280px-Puran_Poli.jpg",
       name: "Puran Poli",
       type: "Sweet Flatbread",
       description: "Stuffed sweet flatbread made with lentils, jaggery and aromatic spices."
     },
     {
       id: "modak",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Ukdiche_Modak.jpg/1280px-Ukdiche_Modak.jpg",
       name: "Modak",
       type: "Sweet",
       description: "Traditional sweet strongly associated with Ganesh Chaturthi."
     },
     {
       id: "thalipeeth",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Thalipeeth.jpg/1280px-Thalipeeth.jpg",
       name: "Thalipeeth",
       type: "Flatbread",
       description: "Multigrain savoury flatbread prepared with regional flour and spices."
@@ -508,6 +529,7 @@
     },
     {
       id: "sol-kadhi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Solkadhi.jpg/1280px-Solkadhi.jpg",
       name: "Sol Kadhi",
       type: "Konkan Drink",
       description: "Cooling coconut-and-kokum preparation associated with the Konkan coast."
@@ -535,18 +557,21 @@
     },
     {
       id: "bhil",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bhil_tribe.jpg/1280px-Bhil_tribe.jpg",
       name: "Bhil",
       region: "Northern and western Maharashtra",
       description: "Indigenous community with distinct music, dance, oral traditions and craft practices."
     },
     {
       id: "gond",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Gonds.jpg/1280px-Gonds.jpg",
       name: "Gond",
       region: "Vidarbha",
       description: "Adivasi community with strong links to oral traditions, performance and visual arts."
     },
     {
       id: "koli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Koli_people.jpg/1280px-Koli_people.jpg",
       name: "Koli",
       region: "Coastal Maharashtra and Mumbai",
       description: "Maritime community with distinctive fishing traditions, festivals, songs and dances."
@@ -565,6 +590,7 @@
     },
     {
       id: "banjara",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Banjara_people.jpg/1280px-Banjara_people.jpg",
       name: "Banjara",
       region: "Across Maharashtra",
       description: "Community known for colourful embroidery, jewellery and performance traditions."
@@ -574,30 +600,35 @@
   culturalPlaces: [
     {
       id: "mumbai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Gateway_of_India%2C_Mumbai.jpg/1280px-Gateway_of_India%2C_Mumbai.jpg",
       name: "Mumbai",
       type: "Cultural Metropolis",
       description: "Historic port city blending colonial architecture, Marathi culture, cinema, theatre and diverse communities."
     },
     {
       id: "pune",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Shaniwar_Wada.jpg/1280px-Shaniwar_Wada.jpg",
       name: "Pune",
       type: "Cultural City",
       description: "Major centre of Marathi literature, education, theatre, classical music and Peshwa-era heritage."
     },
     {
       id: "chhatrapati-sambhajinagar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Bibi_Ka_Maqbara.jpg/1280px-Bibi_Ka_Maqbara.jpg",
       name: "Chhatrapati Sambhajinagar",
       type: "Heritage City",
       description: "Gateway to Ajanta, Ellora and major Deccan monuments and craft traditions."
     },
     {
       id: "kolhapur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Mahalaxmi_Temple%2C_Kolhapur.jpg/1280px-Mahalaxmi_Temple%2C_Kolhapur.jpg",
       name: "Kolhapur",
       type: "Cultural City",
       description: "Known for temple traditions, Maratha heritage, cuisine and crafts."
     },
     {
       id: "nashik",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Panchavati%2C_Nashik.jpg/1280px-Panchavati%2C_Nashik.jpg",
       name: "Nashik",
       type: "Pilgrimage City",
       description: "Ancient religious centre associated with the Godavari, Kumbh traditions and temple heritage."
@@ -610,6 +641,7 @@
     },
     {
       id: "konkan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Murud-Janjira.jpg/1280px-Murud-Janjira.jpg",
       name: "Konkan",
       type: "Cultural Region",
       description: "Coastal region with distinctive foodways, fishing communities, forts and performing traditions."
@@ -619,6 +651,7 @@
   institutions: [
     {
       id: "csmvs",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya.jpg/1280px-Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya.jpg",
       name: "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
       city: "Mumbai",
       type: "Museum",
@@ -626,6 +659,7 @@
     },
     {
       id: "bhau-daji-lad",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Dr._Bhau_Daji_Lad_Museum.jpg/1280px-Dr._Bhau_Daji_Lad_Museum.jpg",
       name: "Dr. Bhau Daji Lad Mumbai City Museum",
       city: "Mumbai",
       type: "Museum",
@@ -633,6 +667,7 @@
     },
     {
       id: "raja-dinkar-kelkar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Raja_Dinkar_Kelkar_Museum.jpg/1280px-Raja_Dinkar_Kelkar_Museum.jpg",
       name: "Raja Dinkar Kelkar Museum",
       city: "Pune",
       type: "Museum",
@@ -640,6 +675,7 @@
     },
     {
       id: "mani-bhavan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Mani_Bhavan.jpg/1280px-Mani_Bhavan.jpg",
       name: "Mani Bhavan Gandhi Sangrahalaya",
       city: "Mumbai",
       type: "Museum",
@@ -673,6 +709,7 @@
     },
     {
       id: "tukaram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Sant_Tukaram.jpg/1280px-Sant_Tukaram.jpg",
       name: "Tukaram",
       description: "Varkari saint-poet celebrated for devotional Abhangs to Vitthal."
     },
@@ -696,16 +733,19 @@
   knowledgeHeritage: [
     {
       id: "varkari-knowledge",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Varkari.jpg/1280px-Varkari.jpg",
       name: "Varkari Knowledge Tradition",
       description: "Living devotional knowledge transmitted through pilgrimage, Abhang singing, saint literature and community practice."
     },
     {
       id: "maratha-fort-engineering",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Nagarkhana%2C_Raigad_Fort%2C_India.jpg/1280px-Nagarkhana%2C_Raigad_Fort%2C_India.jpg",
       name: "Maratha Fort Engineering",
       description: "Knowledge of hill, sea and plateau fortification adapted to Maharashtra's varied terrain."
     },
     {
       id: "warli-oral-knowledge",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Warli_painting.jpg/1280px-Warli_painting.jpg",
       name: "Warli Oral Knowledge",
       description: "Community memory and ecological knowledge expressed through ritual, oral narratives and visual symbols."
     },

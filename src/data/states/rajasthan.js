@@ -130,6 +130,7 @@
     },
     {
       id: "mehrangarh-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Mehrangarh_Fort.jpg/1280px-Mehrangarh_Fort.jpg",
       name: "Mehrangarh Fort",
       location: "Jodhpur",
       period: "15th century CE",
@@ -141,6 +142,7 @@
     },
     {
       id: "junagarh-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Junagarh_Fort%2C_Bikaner.jpg/1280px-Junagarh_Fort%2C_Bikaner.jpg",
       name: "Junagarh Fort",
       location: "Bikaner",
       period: "16th century CE",
@@ -152,6 +154,7 @@
     },
     {
       id: "city-palace-udaipur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/City_Palace%2C_Udaipur.jpg/1280px-City_Palace%2C_Udaipur.jpg",
       name: "City Palace, Udaipur",
       location: "Udaipur",
       period: "16th–20th century CE",
@@ -163,6 +166,7 @@
     },
     {
       id: "hawa-mahal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
       name: "Hawa Mahal",
       location: "Jaipur",
       period: "18th century CE",
@@ -174,6 +178,7 @@
     },
     {
       id: "jal-mahal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Jal_Mahal.jpg/1280px-Jal_Mahal.jpg",
       name: "Jal Mahal",
       location: "Jaipur",
       period: "18th century CE",
@@ -185,6 +190,7 @@
     },
     {
       id: "nahargarh-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Nahargarh_Fort.jpg/1280px-Nahargarh_Fort.jpg",
       name: "Nahargarh Fort",
       location: "Jaipur",
       period: "18th century CE",
@@ -196,6 +202,7 @@
     },
     {
       id: "jaigarh-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Jaigarh_Fort.jpg/1280px-Jaigarh_Fort.jpg",
       name: "Jaigarh Fort",
       location: "Jaipur",
       period: "18th century CE",
@@ -218,6 +225,7 @@
     },
     {
       id: "patwon-ki-haveli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Patwon_ki_Haveli.jpg/1280px-Patwon_ki_Haveli.jpg",
       name: "Patwon Ki Haveli",
       location: "Jaisalmer",
       period: "19th century CE",
@@ -229,6 +237,7 @@
     },
     {
       id: "ranakpur-jain-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Ranakpur_Jain_temple.jpg/1280px-Ranakpur_Jain_temple.jpg",
       name: "Ranakpur Jain Temple",
       location: "Pali",
       period: "15th century CE",
@@ -240,6 +249,7 @@
     },
     {
       id: "dilwara-temples",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Dilwara_temple_at_mount_abu.jpg/1280px-Dilwara_temple_at_mount_abu.jpg",
       name: "Dilwara Jain Temples",
       location: "Mount Abu",
       period: "11th–13th century CE",
@@ -251,6 +261,7 @@
     },
     {
       id: "abhaneri-chand-baori",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Chand_Baori.jpg/1280px-Chand_Baori.jpg",
       name: "Chand Baori, Abhaneri",
       location: "Dausa",
       period: "Ancient–medieval",
@@ -265,6 +276,7 @@
   festivals: [
     {
       id: "gangaur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Gangaur.jpg/1280px-Gangaur.jpg",
       name: "Gangaur",
       type: "Festival",
       region: "Across Rajasthan",
@@ -273,6 +285,7 @@
     },
     {
       id: "teej-rajasthan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Teej.jpg/1280px-Teej.jpg",
       name: "Teej",
       type: "Festival",
       region: "Across Rajasthan",
@@ -289,6 +302,7 @@
     },
     {
       id: "pushkar-fair",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Pushkar_Fair.jpg/1280px-Pushkar_Fair.jpg",
       name: "Pushkar Camel Fair",
       type: "Fair",
       region: "Pushkar",
@@ -380,6 +394,7 @@
   traditions: [
     {
       id: "ghoomar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Ghoomar.jpg/1280px-Ghoomar.jpg",
       name: "Ghoomar",
       category: "Folk Dance",
       description:
@@ -387,6 +402,7 @@
     },
     {
       id: "kalbeliya",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Kalbeliya.jpg/1280px-Kalbeliya.jpg",
       name: "Kalbeliya",
       category: "Folk Dance",
       description:
@@ -394,6 +410,7 @@
     },
     {
       id: "gair",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Gair_dance.jpg/1280px-Gair_dance.jpg",
       name: "Gair",
       category: "Folk Dance",
       description:
@@ -408,6 +425,7 @@
     },
     {
       id: "chari",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Chari_dance.jpg/1280px-Chari_dance.jpg",
       name: "Chari Dance",
       category: "Folk Dance",
       description:
@@ -436,6 +454,7 @@
     },
     {
       id: "kathputli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Kathputli.jpg/1280px-Kathputli.jpg",
       name: "Kathputli",
       category: "Puppetry",
       description:
@@ -505,6 +524,7 @@
     },
     {
       id: "kamaicha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Kamaicha.jpg/1280px-Kamaicha.jpg",
       name: "Kamaicha",
       category: "String",
       description:
@@ -512,6 +532,7 @@
     },
     {
       id: "rajasthani-sarangi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sarangi.jpg/1280px-Sarangi.jpg",
       name: "Rajasthani Sarangi",
       category: "String",
       description:
@@ -519,6 +540,7 @@
     },
     {
       id: "morchang",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Morchang.jpg/1280px-Morchang.jpg",
       name: "Morchang",
       category: "Jew's Harp",
       description:
@@ -526,6 +548,7 @@
     },
     {
       id: "algoza-rajasthan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Algoza.jpg/1280px-Algoza.jpg",
       name: "Algoza",
       category: "Wind",
       description:
@@ -533,6 +556,7 @@
     },
     {
       id: "khartal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Khartal.jpg/1280px-Khartal.jpg",
       name: "Khartal",
       category: "Percussion",
       description:
@@ -578,6 +602,7 @@
     },
     {
       id: "bundi-kota-painting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Bundi_painting.jpg/1280px-Bundi_painting.jpg",
       name: "Bundi-Kota Painting",
       category: "Miniature Painting",
       description:
@@ -602,6 +627,7 @@
   crafts: [
     {
       id: "blue-pottery",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Blue_pottery.jpg/1280px-Blue_pottery.jpg",
       name: "Jaipur Blue Pottery",
       category: "Pottery",
       description:
@@ -616,6 +642,7 @@
     },
     {
       id: "meenakari",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Meenakari.jpg/1280px-Meenakari.jpg",
       name: "Meenakari",
       category: "Jewellery Craft",
       description:
@@ -623,6 +650,7 @@
     },
     {
       id: "kundan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Kundan.jpg/1280px-Kundan.jpg",
       name: "Kundan Jewellery",
       category: "Jewellery Craft",
       description:
@@ -672,6 +700,7 @@
     },
     {
       id: "rajasthani-leather-jutti",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Jutti.jpg/1280px-Jutti.jpg",
       name: "Rajasthani Leather Jutti",
       category: "Leather Craft",
       description:
@@ -682,6 +711,7 @@
   textiles: [
     {
       id: "bandhani",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Bandhani.jpg/1280px-Bandhani.jpg",
       name: "Bandhani",
       category: "Tie-Dye Textile",
       description:
@@ -727,6 +757,7 @@
   cuisine: [
     {
       id: "dal-baati-churma",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Dal_Baati_Churma.jpg/1280px-Dal_Baati_Churma.jpg",
       name: "Dal Baati Churma",
       type: "Traditional Meal",
       description:
@@ -741,6 +772,7 @@
     },
     {
       id: "ker-sangri",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Ker_Sangri.jpg/1280px-Ker_Sangri.jpg",
       name: "Ker Sangri",
       type: "Desert Cuisine",
       description:
@@ -748,6 +780,7 @@
     },
     {
       id: "laal-maas",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Lal_Maas.jpg/1280px-Lal_Maas.jpg",
       name: "Laal Maas",
       type: "Meat Dish",
       description:
@@ -762,6 +795,7 @@
     },
     {
       id: "bajre-ki-roti",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Bajre_Ki_Roti.jpg/1280px-Bajre_Ki_Roti.jpg",
       name: "Bajre ki Roti",
       type: "Staple",
       description:
@@ -769,6 +803,7 @@
     },
     {
       id: "pyaaz-kachori",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Pyaaz_Kachori.jpg/1280px-Pyaaz_Kachori.jpg",
       name: "Pyaaz Kachori",
       type: "Snack",
       description:
@@ -776,6 +811,7 @@
     },
     {
       id: "mirchi-bada",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Mirchi_bada.jpg/1280px-Mirchi_bada.jpg",
       name: "Mirchi Bada",
       type: "Snack",
       description:
@@ -783,6 +819,7 @@
     },
     {
       id: "ghevar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Ghevar.jpg/1280px-Ghevar.jpg",
       name: "Ghevar",
       type: "Sweet",
       description:
@@ -797,6 +834,7 @@
     },
     {
       id: "mohanthal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Mohanthal.jpg/1280px-Mohanthal.jpg",
       name: "Mohanthal",
       type: "Sweet",
       description:
@@ -814,6 +852,7 @@
   communities: [
     {
       id: "bhil",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Bhil_tribe.jpg/1280px-Bhil_tribe.jpg",
       name: "Bhil",
       region: "Southern Rajasthan",
       description:
@@ -835,6 +874,7 @@
     },
     {
       id: "kalbeliya-community",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Kalbeliya.jpg/1280px-Kalbeliya.jpg",
       name: "Kalbeliya Community",
       region: "Western Rajasthan",
       description:
@@ -856,6 +896,7 @@
     },
     {
       id: "rabari",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Rabari.jpg/1280px-Rabari.jpg",
       name: "Rabari",
       region: "Western and southern Rajasthan",
       description:
@@ -880,6 +921,7 @@
   culturalPlaces: [
     {
       id: "jaipur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg",
       name: "Jaipur",
       type: "Heritage City",
       description:
@@ -887,6 +929,7 @@
     },
     {
       id: "jodhpur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Mehrangarh_Fort.jpg/1280px-Mehrangarh_Fort.jpg",
       name: "Jodhpur",
       type: "Heritage City",
       description:
@@ -894,6 +937,7 @@
     },
     {
       id: "udaipur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lake_Pichola.jpg/1280px-Lake_Pichola.jpg",
       name: "Udaipur",
       type: "Heritage City",
       description:
@@ -901,6 +945,7 @@
     },
     {
       id: "jaisalmer",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Jaisalmer_forteresse.jpg/1280px-Jaisalmer_forteresse.jpg",
       name: "Jaisalmer",
       type: "Desert Heritage City",
       description:
@@ -908,6 +953,7 @@
     },
     {
       id: "pushkar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Pushkar_Lake.jpg/1280px-Pushkar_Lake.jpg",
       name: "Pushkar",
       type: "Pilgrimage Town",
       description:
@@ -915,6 +961,7 @@
     },
     {
       id: "nathdwara",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Shrinathji_Temple.jpg/1280px-Shrinathji_Temple.jpg",
       name: "Nathdwara",
       type: "Pilgrimage & Art Centre",
       description:
@@ -929,6 +976,7 @@
     },
     {
       id: "bundi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Bundi_palace.jpg/1280px-Bundi_palace.jpg",
       name: "Bundi",
       type: "Heritage Town",
       description:
@@ -939,6 +987,7 @@
   institutions: [
     {
       id: "albert-hall-museum",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Albert_Hall_Museum.jpg/1280px-Albert_Hall_Museum.jpg",
       name: "Albert Hall Museum",
       city: "Jaipur",
       type: "Museum",
@@ -947,6 +996,7 @@
     },
     {
       id: "anokhi-museum",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Anokhi_Museum_of_Hand_Printing.jpg/1280px-Anokhi_Museum_of_Hand_Printing.jpg",
       name: "Anokhi Museum of Hand Printing",
       city: "Jaipur",
       type: "Craft Museum",
@@ -963,6 +1013,7 @@
     },
     {
       id: "jawahar-kala-kendra",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Jawahar_Kala_Kendra.jpg/1280px-Jawahar_Kala_Kendra.jpg",
       name: "Jawahar Kala Kendra",
       city: "Jaipur",
       type: "Cultural Institution",
@@ -971,6 +1022,7 @@
     },
     {
       id: "city-palace-museum-udaipur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/City_Palace%2C_Udaipur.jpg/1280px-City_Palace%2C_Udaipur.jpg",
       name: "City Palace Museum Udaipur",
       city: "Udaipur",
       type: "Museum",
@@ -993,6 +1045,7 @@
   literature: [
     {
       id: "meerabai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Meera_Bai.jpg/1280px-Meera_Bai.jpg",
       name: "Meera Bai",
       description:
         "Devotional poet-saint whose songs form a major part of North Indian Bhakti literature."
@@ -1026,12 +1079,14 @@
   knowledgeHeritage: [
     {
       id: "jantar-mantar-astronomy",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/20191218_Jantar_Mantar%2C_Jaipur_0908_8989.jpg/1280px-20191218_Jantar_Mantar%2C_Jaipur_0908_8989.jpg",
       name: "Astronomical Knowledge of Jantar Mantar",
       description:
         "Traditional observational astronomy expressed through monumental instruments and mathematical calculation."
     },
     {
       id: "stepwell-engineering",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Chand_Baori.jpg/1280px-Chand_Baori.jpg",
       name: "Stepwell and Water-Harvesting Knowledge",
       description:
         "Traditional systems for storing and accessing water adapted to Rajasthan's arid environments."
