@@ -34,6 +34,7 @@
     },
     {
       id: "vikramshila",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Vikramshila_Mahavihara.jpg/1280px-Vikramshila_Mahavihara.jpg",
       name: "Vikramshila Mahavihara",
       location: "Antichak, Bhagalpur",
       period: "Pala period",
@@ -45,6 +46,7 @@
     },
     {
       id: "kesaria-stupa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kesariya_Stupa_%281%29.jpg/1280px-Kesariya_Stupa_%281%29.jpg",
       name: "Kesaria Stupa",
       location: "East Champaran",
       period: "Ancient",
@@ -56,6 +58,7 @@
     },
     {
       id: "rajgir",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vishwa_Shanti_Stupa%2C_Rajgir.jpg/1280px-Vishwa_Shanti_Stupa%2C_Rajgir.jpg",
       name: "Rajgir",
       location: "Nalanda",
       period: "Ancient",
@@ -67,6 +70,7 @@
     },
     {
       id: "vaishali",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Ashoka_pillar_at_Vaishali%2C_Bihar%2C_India.jpg/1280px-Ashoka_pillar_at_Vaishali%2C_Bihar%2C_India.jpg",
       name: "Vaishali",
       location: "Vaishali",
       period: "Ancient",
@@ -78,6 +82,7 @@
     },
     {
       id: "pawapuri",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Jal_Mandir_Pawapuri.jpg/1280px-Jal_Mandir_Pawapuri.jpg",
       name: "Pawapuri",
       location: "Nalanda",
       period: "Ancient",
@@ -89,6 +94,7 @@
     },
     {
       id: "patna-sahib",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Takht_Sri_Patna_Sahib.jpg/1280px-Takht_Sri_Patna_Sahib.jpg",
       name: "Takht Sri Patna Sahib",
       location: "Patna",
       period: "Sikh heritage",
@@ -100,6 +106,7 @@
     },
     {
       id: "golghar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Golghar%2C_Patna.jpg/1280px-Golghar%2C_Patna.jpg",
       name: "Golghar",
       location: "Patna",
       period: "18th century",
@@ -111,6 +118,7 @@
     },
     {
       id: "sher-shah-tomb",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Sher_Shah_Suri_Tomb.jpg/1280px-Sher_Shah_Suri_Tomb.jpg",
       name: "Sher Shah Suri Tomb",
       location: "Sasaram",
       period: "16th century",
@@ -122,6 +130,7 @@
     },
     {
       id: "barabar-caves",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Lomas_Rishi_entrance.jpg/1280px-Lomas_Rishi_entrance.jpg",
       name: "Barabar Caves",
       location: "Jehanabad",
       period: "Mauryan",
@@ -133,6 +142,7 @@
     },
     {
       id: "mundeshwari-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Mundeshwari_Temple.jpg/1280px-Mundeshwari_Temple.jpg",
       name: "Mundeshwari Temple",
       location: "Kaimur",
       period: "Ancient",
@@ -144,6 +154,7 @@
     },
     {
       id: "maner-sharif",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Maner_Sharif.jpg/1280px-Maner_Sharif.jpg",
       name: "Maner Sharif",
       location: "Patna district",
       period: "Medieval",
@@ -158,6 +169,7 @@
   festivals: [
     {
       id: "chhath-puja",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Chhath_Puja.jpg/1280px-Chhath_Puja.jpg",
       name: "Chhath Puja",
       type: "Festival",
       region: "Across Bihar",
@@ -238,6 +250,7 @@
     },
     {
       id: "holi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Holi.jpg/1280px-Holi.jpg",
       name: "Holi / Phagua",
       type: "Festival",
       region: "Across Bihar",
@@ -246,6 +259,7 @@
     },
     {
       id: "diwali",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Diwali.jpg/1280px-Diwali.jpg",
       name: "Diwali",
       type: "Festival",
       region: "Across Bihar",
@@ -254,6 +268,7 @@
     },
     {
       id: "makar-sankranti",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Makar_Sankranti.jpg/1280px-Makar_Sankranti.jpg",
       name: "Makar Sankranti",
       type: "Festival",
       region: "Across Bihar",
@@ -265,6 +280,7 @@
   traditions: [
     {
       id: "bidesia",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bhikhari_Thakur.jpg/1280px-Bhikhari_Thakur.jpg",
       name: "Bidesia",
       category: "Folk Theatre",
       description:
@@ -369,6 +385,7 @@
   instruments: [
     {
       id: "dholak",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Dholak.jpg/1280px-Dholak.jpg",
       name: "Dholak",
       category: "Percussion",
       description:
@@ -383,6 +400,7 @@
     },
     {
       id: "shehnai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Shehnai.jpg/1280px-Shehnai.jpg",
       name: "Shehnai",
       category: "Wind",
       description:
@@ -390,6 +408,7 @@
     },
     {
       id: "nagara",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Nagara_%28drum%29.jpg/1280px-Nagara_%28drum%29.jpg",
       name: "Nagara",
       category: "Percussion",
       description:
@@ -397,6 +416,7 @@
     },
     {
       id: "bansuri",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Indian_bamboo_flute.jpg/1280px-Indian_bamboo_flute.jpg",
       name: "Bansuri",
       category: "Wind",
       description:
@@ -407,6 +427,7 @@
   arts: [
     {
       id: "madhubani-painting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Madhubani_painting.jpg/1280px-Madhubani_painting.jpg",
       name: "Madhubani / Mithila Painting",
       category: "Painting",
       description:
@@ -438,6 +459,7 @@
   crafts: [
     {
       id: "sikki",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Sikki.jpg/1280px-Sikki.jpg",
       name: "Sikki Craft",
       category: "Grass Craft",
       description:
@@ -507,6 +529,7 @@
   cuisine: [
     {
       id: "litti-chokha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Litti_Chokha.jpg/1280px-Litti_Chokha.jpg",
       name: "Litti Chokha",
       type: "Main Dish",
       description:
@@ -514,6 +537,7 @@
     },
     {
       id: "sattu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Sattu.jpg/1280px-Sattu.jpg",
       name: "Sattu",
       type: "Food Tradition",
       description:
@@ -521,6 +545,7 @@
     },
     {
       id: "ghugni",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Ghugni.jpg/1280px-Ghugni.jpg",
       name: "Ghugni",
       type: "Snack / Curry",
       description:
@@ -528,6 +553,7 @@
     },
     {
       id: "khaja",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Khaja.jpg/1280px-Khaja.jpg",
       name: "Khaja",
       type: "Sweet",
       description:
@@ -535,6 +561,7 @@
     },
     {
       id: "malpua",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Malpua.jpg/1280px-Malpua.jpg",
       name: "Malpua",
       type: "Sweet",
       description:
@@ -542,6 +569,7 @@
     },
     {
       id: "thekua",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Thekua.jpg/1280px-Thekua.jpg",
       name: "Thekua",
       type: "Sweet",
       description:
@@ -556,6 +584,7 @@
     },
     {
       id: "anarsa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Anarsa.jpg/1280px-Anarsa.jpg",
       name: "Anarsa",
       type: "Sweet",
       description:
@@ -577,6 +606,7 @@
     },
     {
       id: "makhana",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Makhana.jpg/1280px-Makhana.jpg",
       name: "Makhana",
       type: "Food Heritage",
       description:
@@ -632,6 +662,7 @@
   culturalPlaces: [
     {
       id: "bodh-gaya",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Mahabodhitemple.jpg/1280px-Mahabodhitemple.jpg",
       name: "Bodh Gaya",
       type: "Pilgrimage & Heritage City",
       description:
@@ -639,6 +670,7 @@
     },
     {
       id: "nalanda",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg/1280px-Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg",
       name: "Nalanda",
       type: "Heritage Landscape",
       description:
@@ -646,6 +678,7 @@
     },
     {
       id: "rajgir",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Vishwa_Shanti_Stupa%2C_Rajgir.jpg/1280px-Vishwa_Shanti_Stupa%2C_Rajgir.jpg",
       name: "Rajgir",
       type: "Heritage City",
       description:
@@ -660,6 +693,7 @@
     },
     {
       id: "madhubani",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Madhubani_painting.jpg/1280px-Madhubani_painting.jpg",
       name: "Madhubani",
       type: "Art & Culture Centre",
       description:
@@ -670,6 +704,7 @@
   institutions: [
     {
       id: "bihar-museum",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Bihar_Museum.jpg/1280px-Bihar_Museum.jpg",
       name: "Bihar Museum",
       city: "Patna",
       type: "Museum",
@@ -678,6 +713,7 @@
     },
     {
       id: "patna-museum",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Patna_Museum.jpg/1280px-Patna_Museum.jpg",
       name: "Patna Museum",
       city: "Patna",
       type: "Museum",
@@ -686,6 +722,7 @@
     },
     {
       id: "khuda-bakhsh-library",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Khuda_Bakhsh_Oriental_Public_Library.jpg/1280px-Khuda_Bakhsh_Oriental_Public_Library.jpg",
       name: "Khuda Bakhsh Oriental Public Library",
       city: "Patna",
       type: "Library",
@@ -714,6 +751,7 @@
   literature: [
     {
       id: "vidyapati",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Vidyapati.jpg/1280px-Vidyapati.jpg",
       name: "Vidyapati",
       description:
         "Influential medieval poet associated strongly with Maithili literary heritage."
@@ -741,18 +779,21 @@
   knowledgeHeritage: [
     {
       id: "nalanda-scholarship",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg/1280px-Temple_No.-_3%2C_Nalanda_Archaeological_Site.jpg",
       name: "Nalanda Scholarly Tradition",
       description:
         "Historic system of advanced Buddhist philosophy, debate, logic and multidisciplinary learning."
     },
     {
       id: "jain-heritage",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Jal_Mandir_Pawapuri.jpg/1280px-Jal_Mandir_Pawapuri.jpg",
       name: "Jain Knowledge Heritage",
       description:
         "Pawapuri, Rajgir and Vaishali preserve important memories of Jain spiritual and intellectual traditions."
     },
     {
       id: "mithila-oral-literary",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Madhubani_painting.jpg/1280px-Madhubani_painting.jpg",
       name: "Mithila Oral and Literary Knowledge",
       description:
         "Songs, stories, ritual practices and literature transmit knowledge across generations."

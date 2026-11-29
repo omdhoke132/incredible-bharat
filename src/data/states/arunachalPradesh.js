@@ -21,6 +21,7 @@
     },
     {
       id: "golden-pagoda",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Golden_Pagoda_Namsai.jpg/1280px-Golden_Pagoda_Namsai.jpg",
       name: "Golden Pagoda",
       type: "Buddhist Heritage",
       period: "Modern",
@@ -51,6 +52,7 @@
     },
     {
       id: "losar-arunachal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Losar.jpg/1280px-Losar.jpg",
       name: "Losar",
       category: "Buddhist New Year",
       description:
@@ -381,11 +383,13 @@
     },
     {
       id: "galo",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Galo_tribe.jpg/1280px-Galo_tribe.jpg",
       name: "Galo",
       association: "Mopin, Popir and traditional cultural practices"
     },
     {
       id: "apatani",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Apatani.jpg/1280px-Apatani.jpg",
       name: "Apatani",
       association: "Dree, weaving and agricultural traditions"
     },
@@ -406,6 +410,7 @@
     },
     {
       id: "mishmi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Mishmi_people.jpg/1280px-Mishmi_people.jpg",
       name: "Mishmi",
       association: "Indigenous cultural and weaving traditions"
     },
@@ -424,6 +429,7 @@
   culturalPlaces: [
     {
       id: "tawang",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Tawang_Monastery_-_the_largest_in_India.jpg/1280px-Tawang_Monastery_-_the_largest_in_India.jpg",
       name: "Tawang",
       type: "Cultural Landscape",
       description:
@@ -431,6 +437,7 @@
     },
     {
       id: "ziro",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Ziro_Valley.jpg/1280px-Ziro_Valley.jpg",
       name: "Ziro Valley",
       type: "Cultural Landscape",
       description:
@@ -438,6 +445,7 @@
     },
     {
       id: "bomdila",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Bomdila_Monastery.jpg/1280px-Bomdila_Monastery.jpg",
       name: "Bomdila",
       type: "Cultural Centre",
       description:
@@ -445,6 +453,7 @@
     },
     {
       id: "namsai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Golden_Pagoda_Namsai.jpg/1280px-Golden_Pagoda_Namsai.jpg",
       name: "Namsai",
       type: "Cultural Centre",
       description:
@@ -496,6 +505,7 @@
     },
     {
       id: "monpa-buddhist-knowledge",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Tawang_Monastery_-_the_largest_in_India.jpg/1280px-Tawang_Monastery_-_the_largest_in_India.jpg",
       name: "Himalayan Buddhist Knowledge Traditions",
       category: "Religious Knowledge",
       description:

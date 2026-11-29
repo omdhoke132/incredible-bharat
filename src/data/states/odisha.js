@@ -22,6 +22,7 @@
     },
     {
       id: "jagannath-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Jagannath_Temple%2C_Puri.jpg/1280px-Jagannath_Temple%2C_Puri.jpg",
       name: "Shree Jagannath Temple",
       location: "Puri",
       period: "12th century CE",
@@ -33,6 +34,7 @@
     },
     {
       id: "lingaraj-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Lingaraj_Temple.jpg/1280px-Lingaraj_Temple.jpg",
       name: "Lingaraj Temple",
       location: "Bhubaneswar",
       period: "11th century CE",
@@ -44,6 +46,7 @@
     },
     {
       id: "mukteshwar-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Mukteshvara_Temple%2C_Bhubaneswar.jpg/1280px-Mukteshvara_Temple%2C_Bhubaneswar.jpg",
       name: "Mukteshwar Temple",
       location: "Bhubaneswar",
       period: "10th century CE",
@@ -55,6 +58,7 @@
     },
     {
       id: "rajarani-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Rajarani_Temple.jpg/1280px-Rajarani_Temple.jpg",
       name: "Rajarani Temple",
       location: "Bhubaneswar",
       period: "11th century CE",
@@ -66,6 +70,7 @@
     },
     {
       id: "parasurameswara-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Parashurameshvara_Temple.jpg/1280px-Parashurameshvara_Temple.jpg",
       name: "Parasurameswara Temple",
       location: "Bhubaneswar",
       period: "7th century CE",
@@ -77,6 +82,7 @@
     },
     {
       id: "udayagiri-khandagiri",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Khandagari_and_Udaygiri_featured_image.jpg/1280px-Khandagari_and_Udaygiri_featured_image.jpg",
       name: "Udayagiri and Khandagiri Caves",
       location: "Bhubaneswar",
       period: "1st century BCE onward",
@@ -88,6 +94,7 @@
     },
     {
       id: "dhauli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Dhauli_Shanti_Stupa.jpg/1280px-Dhauli_Shanti_Stupa.jpg",
       name: "Dhauli Shanti Stupa and Ashokan Landscape",
       location: "Khordha",
       period: "3rd century BCE onward",
@@ -99,6 +106,7 @@
     },
     {
       id: "sisupalgarh",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Pillars_of_Sisupalagarh_1.jpg/1280px-Pillars_of_Sisupalagarh_1.jpg",
       name: "Sisupalgarh",
       location: "Bhubaneswar",
       period: "Ancient",
@@ -110,6 +118,7 @@
     },
     {
       id: "ratnagiri",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Ratnagiri_roof-top_view.jpg/1280px-Ratnagiri_roof-top_view.jpg",
       name: "Ratnagiri Buddhist Complex",
       location: "Jajpur",
       period: "5th–13th century CE",
@@ -132,6 +141,7 @@
     },
     {
       id: "barabati-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Barabati_fort.jpg/1280px-Barabati_fort.jpg",
       name: "Barabati Fort",
       location: "Cuttack",
       period: "13th century onward",
@@ -146,6 +156,7 @@
   festivals: [
     {
       id: "ratha-yatra",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Ratha_Yatra.jpg/1280px-Ratha_Yatra.jpg",
       name: "Ratha Yatra",
       type: "Festival",
       region: "Puri",
@@ -364,6 +375,7 @@
   instruments: [
     {
       id: "mardala",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Mardala.jpg/1280px-Mardala.jpg",
       name: "Mardala",
       category: "Percussion",
       description:
@@ -378,6 +390,7 @@
     },
     {
       id: "mahuri",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Mahuri.jpg/1280px-Mahuri.jpg",
       name: "Mahuri",
       category: "Wind",
       description:
@@ -454,6 +467,7 @@
     },
     {
       id: "dhokra-odisha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Dhokra.jpg/1280px-Dhokra.jpg",
       name: "Dhokra Craft",
       category: "Metal Craft",
       description:
@@ -499,6 +513,7 @@
   textiles: [
     {
       id: "sambalpuri-ikat",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Sambalpuri_saree.jpg/1280px-Sambalpuri_saree.jpg",
       name: "Sambalpuri Ikat",
       category: "Handloom",
       description:
@@ -551,6 +566,7 @@
     },
     {
       id: "pakhala",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Pakhala.jpg/1280px-Pakhala.jpg",
       name: "Pakhala",
       type: "Traditional Dish",
       description:
@@ -558,6 +574,7 @@
     },
     {
       id: "dalma",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Dalma.jpg/1280px-Dalma.jpg",
       name: "Dalma",
       type: "Traditional Dish",
       description:
@@ -565,6 +582,7 @@
     },
     {
       id: "pitha-odisha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Enduri_Pitha.jpg/1280px-Enduri_Pitha.jpg",
       name: "Odia Pitha",
       type: "Traditional Food",
       description:
@@ -586,6 +604,7 @@
     },
     {
       id: "chhena-poda",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Chhenapoda.jpg/1280px-Chhenapoda.jpg",
       name: "Chhena Poda",
       type: "Sweet",
       description:
@@ -593,6 +612,7 @@
     },
     {
       id: "rasagola-odisha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Rasagola.jpg/1280px-Rasagola.jpg",
       name: "Odia Rasagola",
       type: "Sweet",
       description:
@@ -600,6 +620,7 @@
     },
     {
       id: "khaja",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Khaja.jpg/1280px-Khaja.jpg",
       name: "Khaja",
       type: "Sweet",
       description:
@@ -624,6 +645,7 @@
     },
     {
       id: "saora",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Savara_tribe.jpg/1280px-Savara_tribe.jpg",
       name: "Saora",
       region: "Southern Odisha",
       description:
@@ -631,6 +653,7 @@
     },
     {
       id: "bonda",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Bonda_women.jpg/1280px-Bonda_women.jpg",
       name: "Bonda",
       region: "Koraput",
       description:
@@ -669,6 +692,7 @@
   culturalPlaces: [
     {
       id: "puri",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Jagannath_Temple%2C_Puri.jpg/1280px-Jagannath_Temple%2C_Puri.jpg",
       name: "Puri",
       type: "Pilgrimage & Cultural City",
       description:
@@ -676,6 +700,7 @@
     },
     {
       id: "raghurajpur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Raghurajpur.jpg/1280px-Raghurajpur.jpg",
       name: "Raghurajpur",
       type: "Heritage Craft Village",
       description:
@@ -683,6 +708,7 @@
     },
     {
       id: "bhubaneswar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Lingaraj_Temple.jpg/1280px-Lingaraj_Temple.jpg",
       name: "Bhubaneswar",
       type: "Temple Heritage City",
       description:
@@ -697,6 +723,7 @@
     },
     {
       id: "konark",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
       name: "Konark",
       type: "Heritage City",
       description:
@@ -704,6 +731,7 @@
     },
     {
       id: "sambalpur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Samaleswari_Temple%2C_Sambalpur.jpg/1280px-Samaleswari_Temple%2C_Sambalpur.jpg",
       name: "Sambalpur",
       type: "Cultural Centre",
       description:
@@ -718,6 +746,7 @@
     },
     {
       id: "koraput",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Koraput.jpg/1280px-Koraput.jpg",
       name: "Koraput",
       type: "Tribal Cultural Region",
       description:
@@ -728,6 +757,7 @@
   institutions: [
     {
       id: "odisha-state-museum",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Odisha_State_Museum.jpg/1280px-Odisha_State_Museum.jpg",
       name: "Odisha State Museum",
       city: "Bhubaneswar",
       type: "Museum",
@@ -775,6 +805,7 @@
   literature: [
     {
       id: "sarala-dasa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Sarala_Dasa.jpg/1280px-Sarala_Dasa.jpg",
       name: "Sarala Das",
       description:
         "Foundational Odia poet traditionally associated with the Odia Mahabharata and early Odia literary tradition."
@@ -799,6 +830,7 @@
     },
     {
       id: "fakir-mohan-senapati",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Fakir_Mohan_Senapati.jpg/1280px-Fakir_Mohan_Senapati.jpg",
       name: "Fakir Mohan Senapati",
       description:
         "Pioneer of modern Odia prose and fiction."
@@ -808,12 +840,14 @@
   knowledgeHeritage: [
     {
       id: "palm-leaf-manuscripts",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Palm-leaf_manuscript.jpg/1280px-Palm-leaf_manuscript.jpg",
       name: "Palm-Leaf Manuscript Knowledge",
       description:
         "Long-standing tradition of writing, illustration, preservation and transmission on palm leaves."
     },
     {
       id: "kalinga-temple-architecture",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Konarka_Temple.jpg/1280px-Konarka_Temple.jpg",
       name: "Kalinga Temple Architecture",
       description:
         "Sophisticated architectural knowledge expressed through Odisha's rekha deula, pidha deula and related temple forms."

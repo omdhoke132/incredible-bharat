@@ -32,6 +32,7 @@
     },
     {
       id: "rang-ghar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rang_Ghar.jpg/1280px-Rang_Ghar.jpg",
       name: "Rang Ghar",
       type: "Ahom Heritage",
       period: "18th Century",
@@ -42,6 +43,7 @@
     },
     {
       id: "talatal-ghar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Talatal_Ghar.jpg/1280px-Talatal_Ghar.jpg",
       name: "Talatal Ghar",
       type: "Ahom Palace",
       period: "18th Century",
@@ -52,6 +54,7 @@
     },
     {
       id: "kareng-ghar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Kareng_Ghar.jpg/1280px-Kareng_Ghar.jpg",
       name: "Kareng Ghar",
       type: "Royal Palace",
       period: "18th Century",
@@ -62,6 +65,7 @@
     },
     {
       id: "sivasagar-sivadol",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Sivasagar_Sivadol.jpg/1280px-Sivasagar_Sivadol.jpg",
       name: "Sivasagar Sivadol",
       type: "Temple",
       period: "18th Century",
@@ -72,6 +76,7 @@
     },
     {
       id: "majuli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Majuli_Island.jpg/1280px-Majuli_Island.jpg",
       name: "Majuli",
       type: "Cultural Landscape",
       period: "16th Century onward",
@@ -82,6 +87,7 @@
     },
     {
       id: "auniati-satra",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Sky_lamps_at_Sri_Sri_Auniati_Satra%2C_Majuli.jpg/1280px-Sky_lamps_at_Sri_Sri_Auniati_Satra%2C_Majuli.jpg",
       name: "Auniati Satra",
       type: "Neo-Vaishnavite Satra",
       period: "17th Century",
@@ -92,6 +98,7 @@
     },
     {
       id: "samaguri-satra",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/A_huge_mask_at_Samaguri_satra_Majuli.jpg/1280px-A_huge_mask_at_Samaguri_satra_Majuli.jpg",
       name: "Samaguri Satra",
       type: "Cultural Institution",
       period: "17th Century",
@@ -102,6 +109,7 @@
     },
     {
       id: "batadrawa-than",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Bordowa.jpg/1280px-Bordowa.jpg",
       name: "Batadrawa Than",
       type: "Vaishnavite Heritage",
       period: "Medieval",
@@ -115,6 +123,7 @@
   festivals: [
     {
       id: "bohag-bihu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Rongali_Bihu.jpg/1280px-Rongali_Bihu.jpg",
       name: "Bohag Bihu",
       category: "New Year & Spring Festival",
       description:
@@ -129,6 +138,7 @@
     },
     {
       id: "kati-bihu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Kati_Bihu.jpg/1280px-Kati_Bihu.jpg",
       name: "Kati Bihu",
       category: "Agricultural Festival",
       description:
@@ -164,6 +174,7 @@
     },
     {
       id: "me-dam-me-phi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Me_Dam_Me_Phi.jpg/1280px-Me_Dam_Me_Phi.jpg",
       name: "Me-Dam-Me-Phi",
       category: "Ahom Ancestral Festival",
       description:
@@ -199,6 +210,7 @@
     },
     {
       id: "raas-bihu-satra",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Bihu_dance.jpg/1280px-Bihu_dance.jpg",
       name: "Bihu & Satra Cultural Celebrations",
       category: "Living Cultural Tradition",
       description:
@@ -209,6 +221,7 @@
   traditions: [
     {
       id: "sattriya-assam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Sattriya_Dance.jpg/1280px-Sattriya_Dance.jpg",
       name: "Sattriya",
       category: "Classical Dance",
       description:
@@ -216,6 +229,7 @@
     },
     {
       id: "bihu-dance",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Bihu_dance.jpg/1280px-Bihu_dance.jpg",
       name: "Bihu Dance",
       category: "Folk Dance",
       description:
@@ -223,6 +237,7 @@
     },
     {
       id: "bhaona",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Bhaona.jpg/1280px-Bhaona.jpg",
       name: "Bhaona",
       category: "Devotional Theatre",
       description:
@@ -230,6 +245,7 @@
     },
     {
       id: "raas-leela-assam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Raas_Leela.jpg/1280px-Raas_Leela.jpg",
       name: "Raas Leela",
       category: "Dance Drama",
       description:
@@ -282,6 +298,7 @@
     },
     {
       id: "naam-kirtan-assam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Namghar%2C_Assam.jpg/1280px-Namghar%2C_Assam.jpg",
       name: "Naam-Kirtan",
       category: "Devotional Music",
       description:
@@ -299,6 +316,7 @@
   instruments: [
     {
       id: "khol-assam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Khol.jpg/1280px-Khol.jpg",
       name: "Khol",
       category: "Percussion",
       description:
@@ -313,6 +331,7 @@
     },
     {
       id: "gogona",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gogona.jpg/1280px-Gogona.jpg",
       name: "Gogona",
       category: "Mouth Harp",
       description:
@@ -337,6 +356,7 @@
   arts: [
     {
       id: "majuli-mask-making",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Masks_of_Majuli.jpg/1280px-Masks_of_Majuli.jpg",
       name: "Majuli Mask Making",
       category: "Traditional Art",
       description:
@@ -344,6 +364,7 @@
     },
     {
       id: "assamese-painting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Assamese_painting.jpg/1280px-Assamese_painting.jpg",
       name: "Assamese Traditional Painting",
       category: "Visual Art",
       description:
@@ -375,6 +396,7 @@
     },
     {
       id: "muga-silk",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Muga_Silk.jpg/1280px-Muga_Silk.jpg",
       name: "Muga Silk",
       category: "Silk Textile",
       description:
@@ -396,6 +418,7 @@
     },
     {
       id: "japi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Japi.jpg/1280px-Japi.jpg",
       name: "Japi",
       category: "Bamboo Craft",
       description:
@@ -441,6 +464,7 @@
   textiles: [
     {
       id: "mekhela-chador",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Mekhela_chador.jpg/1280px-Mekhela_chador.jpg",
       name: "Mekhela Chador",
       category: "Traditional Dress",
       description:
@@ -448,6 +472,7 @@
     },
     {
       id: "gamocha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Gamusa.jpg/1280px-Gamusa.jpg",
       name: "Gamocha",
       category: "Handwoven Textile",
       description:
@@ -458,6 +483,7 @@
   cuisine: [
     {
       id: "masor-tenga",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Masor_Tenga.jpg/1280px-Masor_Tenga.jpg",
       name: "Masor Tenga",
       category: "Traditional Dish",
       description:
@@ -493,6 +519,7 @@
     },
     {
       id: "jolpaan",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Jolpan.jpg/1280px-Jolpan.jpg",
       name: "Jolpaan",
       category: "Breakfast / Food Tradition",
       description:
@@ -500,6 +527,7 @@
     },
     {
       id: "til-pitha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Til_Pitha.jpg/1280px-Til_Pitha.jpg",
       name: "Til Pitha",
       category: "Festival Food",
       description:
@@ -521,6 +549,7 @@
     },
     {
       id: "assam-tea",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Assam_tea.jpg/1280px-Assam_tea.jpg",
       name: "Assam Tea",
       category: "Agricultural & Culinary Heritage",
       description:
@@ -548,6 +577,7 @@
     },
     {
       id: "bodo",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bodos.jpg/1280px-Bodos.jpg",
       name: "Bodo",
       association: "Baishagu, Bagurumba, Kherai Puja and Indigenous traditions"
     },
@@ -558,6 +588,7 @@
     },
     {
       id: "deori",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Deori_people.jpg/1280px-Deori_people.jpg",
       name: "Deori",
       association: "Majuli and Indigenous Assamese cultural traditions"
     },
@@ -571,6 +602,7 @@
   culturalPlaces: [
     {
       id: "majuli-cultural-landscape",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Majuli_Island.jpg/1280px-Majuli_Island.jpg",
       name: "Majuli",
       type: "Living Cultural Landscape",
       description:
@@ -578,6 +610,7 @@
     },
     {
       id: "sivasagar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Rang_Ghar.jpg/1280px-Rang_Ghar.jpg",
       name: "Sivasagar",
       type: "Historic Cultural City",
       description:
@@ -592,6 +625,7 @@
     },
     {
       id: "barpeta-satra-region",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Barpeta_Satra.jpg/1280px-Barpeta_Satra.jpg",
       name: "Barpeta Satra",
       type: "Satra Cultural Centre",
       description:
@@ -609,6 +643,7 @@
   institutions: [
     {
       id: "assam-state-museum",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Assam_State_Museum.jpg/1280px-Assam_State_Museum.jpg",
       name: "Assam State Museum",
       type: "Museum"
     },
@@ -672,6 +707,7 @@
   knowledgeHeritage: [
     {
       id: "satra-knowledge-system",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Kamalabari_Satra.jpg/1280px-Kamalabari_Satra.jpg",
       name: "Satra Knowledge Tradition",
       category: "Living Knowledge Heritage",
       description:
