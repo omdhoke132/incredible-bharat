@@ -70,6 +70,7 @@
     },
     {
       id: "mysore-palace",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Mysore_Palace.jpg/1280px-Mysore_Palace.jpg",
       name: "Mysuru Palace",
       location: "Mysuru",
       period: "19th–20th century",
@@ -81,6 +82,7 @@
     },
     {
       id: "gol-gumbaz",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gol_Gumbaz.jpg/1280px-Gol_Gumbaz.jpg",
       name: "Gol Gumbaz",
       location: "Vijayapura",
       period: "17th century",
@@ -92,6 +94,7 @@
     },
     {
       id: "badami-caves",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Badami_cave_temples.jpg/1280px-Badami_cave_temples.jpg",
       name: "Badami Cave Temples",
       location: "Bagalkot",
       period: "6th–8th century CE",
@@ -103,6 +106,7 @@
     },
     {
       id: "a-h-le",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Durga_Temple%2C_Aihole.jpg/1280px-Durga_Temple%2C_Aihole.jpg",
       name: "Aihole",
       location: "Bagalkot",
       period: "Ancient–medieval",
@@ -114,6 +118,7 @@
     },
     {
       id: "shravanabelagola",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Gommateshwara_statue.jpg/1280px-Gommateshwara_statue.jpg",
       name: "Shravanabelagola",
       location: "Hassan",
       period: "Ancient–medieval",
@@ -125,6 +130,7 @@
     },
     {
       id: "bidar-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Bidar_Fort.jpg/1280px-Bidar_Fort.jpg",
       name: "Bidar Fort",
       location: "Bidar",
       period: "Medieval",
@@ -136,6 +142,7 @@
     },
     {
       id: "tipu-summer-palace",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Tipu_Sultan%27s_Summer_Palace.jpg/1280px-Tipu_Sultan%27s_Summer_Palace.jpg",
       name: "Tipu Sultan's Summer Palace",
       location: "Bengaluru",
       period: "18th century",
@@ -147,6 +154,7 @@
     },
     {
       id: "srirangapatna",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Srirangapatna_Fort.jpg/1280px-Srirangapatna_Fort.jpg",
       name: "Srirangapatna Heritage Landscape",
       location: "Mandya",
       period: "Medieval–18th century",
@@ -158,6 +166,7 @@
     },
     {
       id: "chitradurga-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Chitradurga_Fort.jpg/1280px-Chitradurga_Fort.jpg",
       name: "Chitradurga Fort",
       location: "Chitradurga",
       period: "Medieval–early modern",
@@ -172,6 +181,7 @@
   festivals: [
     {
       id: "mysuru-dasara",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Mysore_Dasara_procession.jpg/1280px-Mysore_Dasara_procession.jpg",
       name: "Mysuru Dasara",
       type: "Festival",
       region: "Mysuru",
@@ -180,6 +190,7 @@
     },
     {
       id: "ugadi-karnataka",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Ugadi_Pachadi.jpg/1280px-Ugadi_Pachadi.jpg",
       name: "Ugadi",
       type: "New Year Festival",
       region: "Across Karnataka",
@@ -204,6 +215,7 @@
     },
     {
       id: "mahamastakabhisheka",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Mahamastakabhisheka.jpg/1280px-Mahamastakabhisheka.jpg",
       name: "Mahamastakabhisheka",
       type: "Jain Festival",
       region: "Shravanabelagola",
@@ -228,6 +240,7 @@
     },
     {
       id: "kambala",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Kambala.jpg/1280px-Kambala.jpg",
       name: "Kambala",
       type: "Traditional Sport Festival",
       region: "Coastal Karnataka",
@@ -236,6 +249,7 @@
     },
     {
       id: "nagamandala",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Nagamandala.jpg/1280px-Nagamandala.jpg",
       name: "Nagamandala",
       type: "Ritual Tradition",
       region: "Coastal Karnataka",
@@ -287,6 +301,7 @@
   traditions: [
     {
       id: "yakshagana",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Yakshagana.jpg/1280px-Yakshagana.jpg",
       name: "Yakshagana",
       category: "Dance-Drama",
       description:
@@ -294,6 +309,7 @@
     },
     {
       id: "dollu-kunitha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dollu_Kunitha.jpg/1280px-Dollu_Kunitha.jpg",
       name: "Dollu Kunitha",
       category: "Folk Dance",
       description:
@@ -301,6 +317,7 @@
     },
     {
       id: "bhoota-kola",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Bhoota_Kola.jpg/1280px-Bhoota_Kola.jpg",
       name: "Bhoota Kola",
       category: "Ritual Performance",
       description:
@@ -391,6 +408,7 @@
   instruments: [
     {
       id: "mridangam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Mridangam.jpg/1280px-Mridangam.jpg",
       name: "Mridangam",
       category: "Percussion",
       description:
@@ -398,6 +416,7 @@
     },
     {
       id: "chande",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Chande.jpg/1280px-Chande.jpg",
       name: "Chande",
       category: "Percussion",
       description:
@@ -405,6 +424,7 @@
     },
     {
       id: "maddale",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Maddale.jpg/1280px-Maddale.jpg",
       name: "Maddale",
       category: "Percussion",
       description:
@@ -412,6 +432,7 @@
     },
     {
       id: "veena",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Veena.jpg/1280px-Veena.jpg",
       name: "Veena",
       category: "String",
       description:
@@ -429,6 +450,7 @@
   arts: [
     {
       id: "mysore-painting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Mysore_painting.jpg/1280px-Mysore_painting.jpg",
       name: "Mysore Painting",
       category: "Painting",
       description:
@@ -436,6 +458,7 @@
     },
     {
       id: "kasuti",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kasuti_embroidery.jpg/1280px-Kasuti_embroidery.jpg",
       name: "Kasuti Embroidery",
       category: "Textile Art",
       description:
@@ -474,6 +497,7 @@
     },
     {
       id: "bidriware",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Bidriware.jpg/1280px-Bidriware.jpg",
       name: "Bidriware",
       category: "Metal Craft",
       description:
@@ -502,6 +526,7 @@
     },
     {
       id: "kasuti-craft",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Kasuti_embroidery.jpg/1280px-Kasuti_embroidery.jpg",
       name: "Kasuti",
       category: "Embroidery",
       description:
@@ -512,6 +537,7 @@
   textiles: [
     {
       id: "mysore-silk",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Mysore_Silk_Saree.jpg/1280px-Mysore_Silk_Saree.jpg",
       name: "Mysore Silk",
       category: "Silk Textile",
       description:
@@ -519,6 +545,7 @@
     },
     {
       id: "ilkal-saree",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Ilkal_saree.jpg/1280px-Ilkal_saree.jpg",
       name: "Ilkal Saree",
       category: "Handloom",
       description:
@@ -550,6 +577,7 @@
   cuisine: [
     {
       id: "mysore-masala-dosa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Mysore_Masala_Dosa.jpg/1280px-Mysore_Masala_Dosa.jpg",
       name: "Mysore Masala Dosa",
       type: "Breakfast",
       description:
@@ -557,6 +585,7 @@
     },
     {
       id: "mysore-pak",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Mysore_Pak.jpg/1280px-Mysore_Pak.jpg",
       name: "Mysore Pak",
       type: "Sweet",
       description:
@@ -564,6 +593,7 @@
     },
     {
       id: "ragi-mudde",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Ragi_Mudde.jpg/1280px-Ragi_Mudde.jpg",
       name: "Ragi Mudde",
       type: "Staple Dish",
       description:
@@ -578,6 +608,7 @@
     },
     {
       id: "neer-dosa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Neer_Dosa.jpg/1280px-Neer_Dosa.jpg",
       name: "Neer Dosa",
       type: "Coastal Dish",
       description:
@@ -585,6 +616,7 @@
     },
     {
       id: "kori-gassi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Kori_Rotti.jpg/1280px-Kori_Rotti.jpg",
       name: "Kori Gassi",
       type: "Coastal Dish",
       description:
@@ -592,6 +624,7 @@
     },
     {
       id: "pandi-curry",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Pandi_Curry.jpg/1280px-Pandi_Curry.jpg",
       name: "Pandi Curry",
       type: "Kodava Cuisine",
       description:
@@ -606,6 +639,7 @@
     },
     {
       id: "jolada-rotti",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Jolada_rotti.jpg/1280px-Jolada_rotti.jpg",
       name: "Jolada Rotti",
       type: "North Karnataka Dish",
       description:
@@ -620,6 +654,7 @@
     },
     {
       id: "dharwad-peda",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Dharwad_pedha.jpg/1280px-Dharwad_pedha.jpg",
       name: "Dharwad Peda",
       type: "Sweet",
       description:
@@ -651,6 +686,7 @@
     },
     {
       id: "lambani",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Lambani.jpg/1280px-Lambani.jpg",
       name: "Lambani",
       region: "North Karnataka",
       description:
@@ -675,6 +711,7 @@
   culturalPlaces: [
     {
       id: "mysuru",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Mysore_Palace.jpg/1280px-Mysore_Palace.jpg",
       name: "Mysuru",
       type: "Cultural City",
       description:
@@ -682,6 +719,7 @@
     },
     {
       id: "hampi-cultural-landscape",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg/1280px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%2C_Hampi_%2804%29_%28cropped%29.jpg",
       name: "Hampi",
       type: "Heritage Landscape",
       description:
@@ -689,6 +727,7 @@
     },
     {
       id: "udupi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Udupi_Krishna_Temple.jpg/1280px-Udupi_Krishna_Temple.jpg",
       name: "Udupi",
       type: "Pilgrimage & Food Culture",
       description:
@@ -696,6 +735,7 @@
     },
     {
       id: "coastal-karnataka",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Malpe_Beach.jpg/1280px-Malpe_Beach.jpg",
       name: "Coastal Karnataka",
       type: "Cultural Region",
       description:
@@ -703,6 +743,7 @@
     },
     {
       id: "kodagu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Kodagu.jpg/1280px-Kodagu.jpg",
       name: "Kodagu",
       type: "Cultural Region",
       description:
@@ -713,6 +754,7 @@
   institutions: [
     {
       id: "janapada-loka",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Janapada_Loka.jpg/1280px-Janapada_Loka.jpg",
       name: "Janapada Loka",
       city: "Ramanagara",
       type: "Folk Culture Centre",
@@ -729,6 +771,7 @@
     },
     {
       id: "karnataka-state-museum",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Government_Museum%2C_Bengaluru.jpg/1280px-Government_Museum%2C_Bengaluru.jpg",
       name: "Government Museum Bengaluru",
       city: "Bengaluru",
       type: "Museum",
@@ -804,12 +847,14 @@
     },
     {
       id: "hoysala-stone-carving",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Hoysaleshwara_temple_in_Monsoon.JPG/1280px-Hoysaleshwara_temple_in_Monsoon.JPG",
       name: "Hoysala Stone-Carving Knowledge",
       description:
         "Highly refined architectural carving tradition expressed across Belur, Halebidu and Somanathapura."
     },
     {
       id: "yakshagana-oral-knowledge",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Yakshagana.jpg/1280px-Yakshagana.jpg",
       name: "Yakshagana Performance Knowledge",
       description:
         "Intergenerational knowledge of music, dialogue, costume, movement and narrative performance."

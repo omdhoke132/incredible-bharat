@@ -10,6 +10,7 @@
   heritage: [
     {
       id: "amaravati",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Amaravathi.jpg/1280px-Amaravathi.jpg",
       name: "Amaravati",
       type: "Buddhist Heritage",
       period: "Ancient",
@@ -20,6 +21,7 @@
     },
     {
       id: "lepakshi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Lepakshi_Temple.jpg/1280px-Lepakshi_Temple.jpg",
       name: "Lepakshi Veerabhadra Temple",
       type: "Temple",
       period: "Vijayanagara",
@@ -30,6 +32,7 @@
     },
     {
       id: "undavalli-caves",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Undavalli_Caves.jpg/1280px-Undavalli_Caves.jpg",
       name: "Undavalli Caves",
       type: "Rock-cut Heritage",
       period: "Ancient",
@@ -40,6 +43,7 @@
     },
     {
       id: "kondapalli-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Kondapalli_Fort.jpg/1280px-Kondapalli_Fort.jpg",
       name: "Kondapalli Fort",
       type: "Fort",
       period: "Medieval",
@@ -61,6 +65,7 @@
     },
     {
       id: "kanaka-durga",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Kanaka_Durga_Temple.jpg/1280px-Kanaka_Durga_Temple.jpg",
       name: "Kanaka Durga Temple",
       type: "Temple & Pilgrimage",
       period: "Historic",
@@ -71,6 +76,7 @@
     },
     {
       id: "chandragiri-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Chandragiri_Fort.jpg/1280px-Chandragiri_Fort.jpg",
       name: "Chandragiri Fort",
       type: "Fort",
       period: "Vijayanagara",
@@ -81,6 +87,7 @@
     },
     {
       id: "srikalahasti",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Srikalahasti_temple.jpg/1280px-Srikalahasti_temple.jpg",
       name: "Srikalahasti Temple",
       type: "Temple & Pilgrimage",
       period: "Historic",
@@ -94,6 +101,7 @@
   festivals: [
     {
       id: "ugadi-ap",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Ugadi_Pachadi.jpg/1280px-Ugadi_Pachadi.jpg",
       name: "Ugadi",
       category: "New Year Festival",
       description:
@@ -101,6 +109,7 @@
     },
     {
       id: "sankranti-ap",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Makar_Sankranti.jpg/1280px-Makar_Sankranti.jpg",
       name: "Sankranti",
       category: "Harvest Festival",
       description:
@@ -108,6 +117,7 @@
     },
     {
       id: "dussehra-ap",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Dussehra.jpg/1280px-Dussehra.jpg",
       name: "Dussehra",
       category: "Religious Festival",
       description:
@@ -115,6 +125,7 @@
     },
     {
       id: "vinayaka-chavithi-ap",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Ganesh_Chaturthi.jpg/1280px-Ganesh_Chaturthi.jpg",
       name: "Vinayaka Chavithi",
       category: "Religious Festival",
       description:
@@ -122,6 +133,7 @@
     },
     {
       id: "maha-shivaratri-ap",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Maha_Shivratri.jpg/1280px-Maha_Shivratri.jpg",
       name: "Maha Shivaratri",
       category: "Religious Festival",
       description:
@@ -129,6 +141,7 @@
     },
     {
       id: "krishna-pushkaram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Krishna_Pushkaralu.jpg/1280px-Krishna_Pushkaralu.jpg",
       name: "Krishna Pushkaram",
       category: "Pilgrimage Festival",
       description:
@@ -167,6 +180,7 @@
   traditions: [
     {
       id: "kuchipudi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Kuchipudi.jpg/1280px-Kuchipudi.jpg",
       name: "Kuchipudi",
       category: "Classical Dance-Drama",
       description:
@@ -188,6 +202,7 @@
     },
     {
       id: "dhimsa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Dhimsa_Dance.jpg/1280px-Dhimsa_Dance.jpg",
       name: "Dhimsa",
       category: "Folk Dance",
       description:
@@ -216,6 +231,7 @@
     },
     {
       id: "uggu-katha",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Oggu_Katha.jpg/1280px-Oggu_Katha.jpg",
       name: "Uggu Katha",
       category: "Storytelling",
       description:
@@ -260,6 +276,7 @@
   arts: [
     {
       id: "kalamkari-ap",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Kalamkari.jpg/1280px-Kalamkari.jpg",
       name: "Kalamkari",
       category: "Textile Art",
       description:
@@ -267,6 +284,7 @@
     },
     {
       id: "kondapalli-toys",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Kondapalli_toys.jpg/1280px-Kondapalli_toys.jpg",
       name: "Kondapalli Toys",
       category: "Wood Craft",
       description:
@@ -291,6 +309,7 @@
   crafts: [
     {
       id: "mangalagiri-handloom",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Mangalagiri_Sarees.jpg/1280px-Mangalagiri_Sarees.jpg",
       name: "Mangalagiri Handloom",
       category: "Textile Craft",
       description:
@@ -343,6 +362,7 @@
     },
     {
       id: "pulihora-ap",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Pulihora.jpg/1280px-Pulihora.jpg",
       name: "Pulihora",
       category: "Rice Dish",
       description:
@@ -350,6 +370,7 @@
     },
     {
       id: "pesarattu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Pesarattu.jpg/1280px-Pesarattu.jpg",
       name: "Pesarattu",
       category: "Breakfast",
       description:
@@ -404,6 +425,7 @@
   culturalPlaces: [
     {
       id: "ap-shilparamam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Shilparamam.jpg/1280px-Shilparamam.jpg",
       name: "AP Shilparamam",
       type: "Cultural Village",
       description:
@@ -421,6 +443,7 @@
   institutions: [
     {
       id: "ap-shilparamam-institution",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Shilparamam.jpg/1280px-Shilparamam.jpg",
       name: "Andhra Pradesh Shilparamam",
       type: "Cultural Institution"
     }
@@ -435,6 +458,7 @@
   knowledgeHeritage: [
     {
       id: "kuchipudi-knowledge",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Kuchipudi_dance.jpg/1280px-Kuchipudi_dance.jpg",
       name: "Kuchipudi Performance Tradition",
       category: "Performing Arts Knowledge"
     },

@@ -82,6 +82,7 @@
     },
     {
       id: "meenaakshi-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Meenakshi_Amman_Temple.jpg/1280px-Meenakshi_Amman_Temple.jpg",
       name: "Meenakshi Amman Temple",
       location: "Madurai",
       period: "Medieval–early modern",
@@ -93,6 +94,7 @@
     },
     {
       id: "ramanathaswamy-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ramanathaswamy_Temple.jpg/1280px-Ramanathaswamy_Temple.jpg",
       name: "Ramanathaswamy Temple",
       location: "Rameswaram",
       period: "Medieval–early modern",
@@ -104,6 +106,7 @@
     },
     {
       id: "nataraja-chidambaram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Chidambaram_Temple.jpg/1280px-Chidambaram_Temple.jpg",
       name: "Nataraja Temple, Chidambaram",
       location: "Chidambaram",
       period: "Ancient–medieval",
@@ -115,6 +118,7 @@
     },
     {
       id: "srirangam-temple",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Srirangam_Temple_Gopuram_View.jpg/1280px-Srirangam_Temple_Gopuram_View.jpg",
       name: "Sri Ranganathaswamy Temple",
       location: "Srirangam",
       period: "Medieval–early modern",
@@ -126,6 +130,7 @@
     },
     {
       id: "kanchipuram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Varadharaja_Perumal_Temple%2C_Kanchipuram.jpg/1280px-Varadharaja_Perumal_Temple%2C_Kanchipuram.jpg",
       name: "Kanchipuram Temple Heritage",
       location: "Kanchipuram",
       period: "Ancient–medieval",
@@ -137,6 +142,7 @@
     },
     {
       id: "vellore-fort",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Vellore_Fort.jpg/1280px-Vellore_Fort.jpg",
       name: "Vellore Fort",
       location: "Vellore",
       period: "16th century CE",
@@ -148,6 +154,7 @@
     },
     {
       id: "fort-st-george",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Fort_St._George%2C_Chennai.jpg/1280px-Fort_St._George%2C_Chennai.jpg",
       name: "Fort St. George",
       location: "Chennai",
       period: "17th century CE",
@@ -159,6 +166,7 @@
     },
     {
       id: "chettinad-heritage",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Karaikudi-MSMM_House-WUS04363.jpg/1280px-Karaikudi-MSMM_House-WUS04363.jpg",
       name: "Chettinad Heritage Mansions",
       location: "Sivaganga and Pudukottai region",
       period: "19th–20th century",
@@ -170,6 +178,7 @@
     },
     {
       id: "arunachaleswarar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Tiruvannamalai_Temple_Tower.jpg/1280px-Tiruvannamalai_Temple_Tower.jpg",
       name: "Arunachaleswarar Temple",
       location: "Tiruvannamalai",
       period: "Medieval–early modern",
@@ -195,6 +204,7 @@
   festivals: [
     {
       id: "pongal",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Pongal.jpg/1280px-Pongal.jpg",
       name: "Pongal",
       type: "Harvest Festival",
       region: "Across Tamil Nadu",
@@ -203,6 +213,7 @@
     },
     {
       id: "jallikattu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Jallikattu.jpg/1280px-Jallikattu.jpg",
       name: "Jallikattu",
       type: "Traditional Sport",
       region: "Tamil Nadu",
@@ -219,6 +230,7 @@
     },
     {
       id: "thaipusam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Thaipusam.jpg/1280px-Thaipusam.jpg",
       name: "Thaipusam",
       type: "Religious Festival",
       region: "Across Tamil Nadu",
@@ -227,6 +239,7 @@
     },
     {
       id: "karthigai-deepam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Karthigai_Deepam.jpg/1280px-Karthigai_Deepam.jpg",
       name: "Karthigai Deepam",
       type: "Festival",
       region: "Across Tamil Nadu",
@@ -275,6 +288,7 @@
     },
     {
       id: "navaratri-golu",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Golu.jpg/1280px-Golu.jpg",
       name: "Navaratri Golu",
       type: "Festival Tradition",
       region: "Tamil Nadu",
@@ -302,6 +316,7 @@
   traditions: [
     {
       id: "bharatanatyam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bharatanatyam.jpg/1280px-Bharatanatyam.jpg",
       name: "Bharatanatyam",
       category: "Classical Dance",
       description:
@@ -309,6 +324,7 @@
     },
     {
       id: "karagattam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Karagattam.jpg/1280px-Karagattam.jpg",
       name: "Karagattam",
       category: "Folk Dance",
       description:
@@ -316,6 +332,7 @@
     },
     {
       id: "kavadi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Kavadi.jpg/1280px-Kavadi.jpg",
       name: "Kavadi Attam",
       category: "Devotional Dance",
       description:
@@ -330,6 +347,7 @@
     },
     {
       id: "kummi",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Kummi.jpg/1280px-Kummi.jpg",
       name: "Kummi",
       category: "Folk Dance",
       description:
@@ -351,6 +369,7 @@
     },
     {
       id: "poikkal-kuthirai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Poikkal_Kuthirai.jpg/1280px-Poikkal_Kuthirai.jpg",
       name: "Poikkal Kuthirai Attam",
       category: "Folk Dance",
       description:
@@ -365,6 +384,7 @@
     },
     {
       id: "parai-attam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Parai_attam.jpg/1280px-Parai_attam.jpg",
       name: "Parai Attam",
       category: "Percussive Performance",
       description:
@@ -393,6 +413,7 @@
     },
     {
       id: "silambattam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Silambam.jpg/1280px-Silambam.jpg",
       name: "Silambattam",
       category: "Martial Tradition",
       description:
@@ -448,6 +469,7 @@
   instruments: [
     {
       id: "nadaswaram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Nadaswaram.jpg/1280px-Nadaswaram.jpg",
       name: "Nadaswaram",
       category: "Wind",
       description:
@@ -455,6 +477,7 @@
     },
     {
       id: "thavil",
+      image: "https://upload.wikimedia.org/wikipedia/commons/d/de/Tavil.jpg",
       name: "Thavil",
       category: "Percussion",
       description:
@@ -462,6 +485,7 @@
     },
     {
       id: "veena-tamil",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Veena.jpg/1280px-Veena.jpg",
       name: "Veena",
       category: "String",
       description:
@@ -469,6 +493,7 @@
     },
     {
       id: "mridangam-tamil",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Mridangam.jpg/1280px-Mridangam.jpg",
       name: "Mridangam",
       category: "Percussion",
       description:
@@ -476,6 +501,7 @@
     },
     {
       id: "parai-instrument",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Parai.jpg/1280px-Parai.jpg",
       name: "Parai",
       category: "Percussion",
       description:
@@ -493,6 +519,7 @@
   arts: [
     {
       id: "tanjore-painting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Tanjore_painting.jpg/1280px-Tanjore_painting.jpg",
       name: "Tanjore Painting",
       category: "Painting",
       description:
@@ -500,6 +527,7 @@
     },
     {
       id: "kolam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Kolam.jpg/1280px-Kolam.jpg",
       name: "Kolam",
       category: "Ritual Floor Art",
       description:
@@ -507,6 +535,7 @@
     },
     {
       id: "chola-bronze",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Nataraja_bronze.jpg/1280px-Nataraja_bronze.jpg",
       name: "Chola Bronze Sculpture",
       category: "Sculpture",
       description:
@@ -521,6 +550,7 @@
     },
     {
       id: "mahabalipuram-carving",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Arjuna%27s_Penance.jpg/1280px-Arjuna%27s_Penance.jpg",
       name: "Mahabalipuram Stone Carving",
       category: "Stone Art",
       description:
@@ -552,6 +582,7 @@
     },
     {
       id: "thanjavur-dolls",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Thanjavur_Dancing_Dolls.jpg/1280px-Thanjavur_Dancing_Dolls.jpg",
       name: "Thanjavur Dancing Dolls",
       category: "Toy Craft",
       description:
@@ -614,6 +645,7 @@
   cuisine: [
     {
       id: "idli",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Idli.jpg/1280px-Idli.jpg",
       name: "Idli",
       type: "Breakfast",
       description:
@@ -621,6 +653,7 @@
     },
     {
       id: "dosa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Masala_Dosa.jpg/1280px-Masala_Dosa.jpg",
       name: "Dosa",
       type: "Breakfast",
       description:
@@ -628,6 +661,7 @@
     },
     {
       id: "sambar",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Sambar.jpg/1280px-Sambar.jpg",
       name: "Sambar",
       type: "Lentil Dish",
       description:
@@ -635,6 +669,7 @@
     },
     {
       id: "rasam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Tomato_Rasam.jpg/1280px-Tomato_Rasam.jpg",
       name: "Rasam",
       type: "Soup / Accompaniment",
       description:
@@ -642,6 +677,7 @@
     },
     {
       id: "pongal-food",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Ven_Pongal.jpg/1280px-Ven_Pongal.jpg",
       name: "Pongal",
       type: "Festive Dish",
       description:
@@ -649,6 +685,7 @@
     },
     {
       id: "chettinad-cuisine",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Chicken_Chettinad.jpg/1280px-Chicken_Chettinad.jpg",
       name: "Chettinad Cuisine",
       type: "Regional Cuisine",
       description:
@@ -670,6 +707,7 @@
     },
     {
       id: "tirunelveli-halwa",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Tirunelveli_halwa.jpg/1280px-Tirunelveli_halwa.jpg",
       name: "Tirunelveli Halwa",
       type: "Sweet",
       description:
@@ -687,6 +725,7 @@
   communities: [
     {
       id: "toda",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Todas.jpg/1280px-Todas.jpg",
       name: "Toda",
       region: "Nilgiris",
       description:
@@ -725,6 +764,7 @@
   culturalPlaces: [
     {
       id: "madurai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Meenakshi_Amman_Temple.jpg/1280px-Meenakshi_Amman_Temple.jpg",
       name: "Madurai",
       type: "Temple & Cultural City",
       description:
@@ -732,6 +772,7 @@
     },
     {
       id: "thanjavur",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1280px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg",
       name: "Thanjavur",
       type: "Heritage City",
       description:
@@ -739,6 +780,7 @@
     },
     {
       id: "chennai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Marina_Beach.jpg/1280px-Marina_Beach.jpg",
       name: "Chennai",
       type: "Cultural Metropolis",
       description:
@@ -753,6 +795,7 @@
     },
     {
       id: "rameswaram",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Ramanathaswamy_Temple.jpg/1280px-Ramanathaswamy_Temple.jpg",
       name: "Rameswaram",
       type: "Pilgrimage City",
       description:
@@ -774,6 +817,7 @@
     },
     {
       id: "nilgiris",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/NMR_train_at_Ketti_05-02-26_75.jpeg/1280px-NMR_train_at_Ketti_05-02-26_75.jpeg",
       name: "Nilgiris",
       type: "Cultural Landscape",
       description:
@@ -800,6 +844,7 @@
     },
     {
       id: "government-museum-chennai",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Government_Museum%2C_Chennai.jpg/1280px-Government_Museum%2C_Chennai.jpg",
       name: "Government Museum Chennai",
       city: "Chennai",
       type: "Museum",
@@ -853,6 +898,7 @@
     },
     {
       id: "thirukkural",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Tirukkural.jpg/1280px-Tirukkural.jpg",
       name: "Thirukkural",
       description:
         "Classical Tamil ethical text traditionally attributed to Thiruvalluvar."
@@ -871,6 +917,7 @@
     },
     {
       id: "kambaramayanam",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Kambar.jpg/1280px-Kambar.jpg",
       name: "Kamba Ramayanam",
       description:
         "Major medieval Tamil retelling of the Ramayana by Kamban."
@@ -883,6 +930,7 @@
     },
     {
       id: "subramania-bharati",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Subramanya_Bharathi.jpg/1280px-Subramanya_Bharathi.jpg",
       name: "Subramania Bharati",
       description:
         "Modern Tamil poet whose works combined literature, social reform, nationalism and spiritual themes."
@@ -910,12 +958,14 @@
     },
     {
       id: "dravidian-temple-engineering",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg/1280px-Brihadisvara_Temple_during_Maha_Shivaratri-WUS03611_%28edit%29.jpg",
       name: "Dravidian Temple Architecture",
       description:
         "Advanced knowledge of monumental planning, stone construction, sculpture, water systems and sacred geometry."
     },
     {
       id: "chola-bronze-casting",
+      image: "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Nataraja_bronze.jpg/1280px-Nataraja_bronze.jpg",
       name: "Lost-Wax Bronze Casting",
       description:
         "Highly specialised metal-casting knowledge developed to produce sacred images and sculptural masterpieces."
